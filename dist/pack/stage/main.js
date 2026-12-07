@@ -48,7 +48,7 @@ const hostFrame = window.frameElement;
 let teammates = [];
 document.documentElement.dataset.packKind = hostFrame.dataset.kind;
 $('#packHeading').textContent = hostFrame.dataset.heading;
-document.title = `${hostFrame.dataset.heading} · 机会雷达`;
+document.title = `${hostFrame.dataset.heading} · ${PACK_BRAND.logo}`;
 $('#poolCaption').textContent = hostFrame.dataset.pool;
 $('#enrollLabel').textContent = hostFrame.dataset.enrollLabel;
 $('#enrollBtn').addEventListener('click', () => hostFrame.enroll());
@@ -1118,7 +1118,7 @@ function buildCardBackMarkup() {
     `<path d="M100 84 L106 126 L148 132 L106 138 L100 180 L94 138 L52 132 L94 126 Z" fill="none" stroke="currentColor" stroke-opacity="0.28" stroke-width="0.7"/>` +
     `</svg>` +
     `<div class="card-back-crest"><span class="card-back-gem">◆</span></div>` +
-    `<span class="card-back-top">RADAR · S01</span>` +
+    `<span class="card-back-top">${PACK_BRAND.seriesCode}</span>` +
     `<span class="card-back-sub">DAILY DRAW</span>` +
     `</div>`
   );

@@ -7,14 +7,14 @@
  */
 
 export const PACK_BRAND = {
-  logo: '机会雷达',
-  seriesCode: 'RADAR · S01',
+  logo: '机会喵',
+  seriesCode: 'CHANCES · S01',
   tearHint: 'TEAR HERE  ⟶',
-  footerLeft: 'OPPORTUNITY RADAR',
+  footerLeft: 'CHANCES',
   footerRight: '3 CARDS',
-  microSpec: 'OPPORTUNITY RADAR  /  DAILY DRAW',
-  backHeadline: '机会雷达\n每包三条机会',
-  backSpec: 'OPPORTUNITY RADAR  /  DAILY DRAW',
+  microSpec: 'CHANCES  /  DAILY DRAW',
+  backHeadline: '机会喵\n每包三条机会',
+  backSpec: 'CHANCES  /  DAILY DRAW',
 };
 
 export const PACK_THEMES = [

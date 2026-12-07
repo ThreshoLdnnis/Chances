@@ -1,3 +1,5 @@
+export const siteName = '机会喵';
+
 const paths = {
   radar: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7M12 3v2m0 14v2M3 12h2m14 0h2"/><circle cx="8" cy="15" r="1" fill="currentColor"/>',
   calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 5h2m3 0h2m3 0h1m-11 3h2m3 0h2"/>',
@@ -45,10 +47,12 @@ export function categoryFor(resource) {
   return categories[resource.category] || categories.活动;
 }
 
+const shanghaiDate = new Intl.DateTimeFormat('en', {
+  timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
+});
+
 export function dayKey(date = new Date()) {
-  const parts = new Intl.DateTimeFormat('en', {
-    timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
-  }).formatToParts(date);
+  const parts = shanghaiDate.formatToParts(date);
   const part = (type) => parts.find((entry) => entry.type === type).value;
   return `${part('year')}-${part('month')}-${part('day')}`;
 }
@@ -131,18 +135,19 @@ export function updateSaves() {
 
 export function resourceLink(resource, from = '') {
   const origin = from ? `&from=${encodeURIComponent(from)}` : '';
-  return `/?resource=${encodeURIComponent(resource.id)}${origin}`;
+  const catalog = ['events', 'careers'].includes(resource.kind) ? `&catalog=${resource.kind}` : '';
+  return `/?resource=${encodeURIComponent(resource.id)}${origin}${catalog}`;
 }
 
 export function mountChrome(active) {
   document.querySelector('#top').innerHTML = `<div class="header-inner">
-    <a href="/" class="brand"><img src="/assets/icon.svg" width="37" height="37" alt=""><span>机会雷达<small>OPPORTUNITY RADAR</small></span></a>
+    <a href="/" class="brand"><img src="/assets/chances-cat-pink.png" width="37" height="37" alt=""><span>${siteName}<small>CHANCES</small></span></a>
     <nav aria-label="主导航" class="main-nav">
       ${[["events", "/", "calendar", "看看活动"], ["careers", "/?view=careers", "briefcase", "捞捞实习"], ["hall", "/hall/index.html", "layers", "佛系大厅"], ["saved", "/?view=saved", "bookmark", "收藏抽屉"]].map(([view, href, mark, label]) => `<a href="${href}" ${view === active ? 'aria-current="page"' : ''}>${icon(mark)}<span>${label}</span>${view === 'saved' ? '<b id="saved-count" hidden></b>' : ''}</a>`).join('')}
     </nav>
     <button type="button" id="developer-open" class="developer-button" aria-label="开发者" title="开发者">${icon('code')}</button>
   </div>`;
-  document.querySelector('#footer').innerHTML = '<div class="footer-inner"><span><strong>机会雷达</strong><span class="footer-divider"></span>活动与职业机会共享平台</span><span>报名及申请信息以官方页面为准</span></div>';
+  document.querySelector('#footer').innerHTML = `<div class="footer-inner"><span><strong>${siteName}</strong><span class="footer-divider"></span>活动与职业机会共享平台</span><span>报名及申请信息以官方页面为准</span></div>`;
   const dialog = document.querySelector('#developer');
   dialog.innerHTML = `<header class="dialog-head"><h2 id="developer-title">开发者</h2><button type="button" id="developer-close" class="plain-icon" aria-label="关闭开发者介绍">${icon('close')}</button></header>
     <div class="dialog-body"><img class="developer-avatar" src="/assets/developer-avatar.jpg" width="88" height="88" loading="lazy" alt=""><h3>ZhuFeiyang(Timofey)</h3><p>Vibe Coding殿堂级玩家,股市游龙-主业香港量化研究，AI保姆-副业AI产品开发.唯一宗主-蔡徐坤.</p>
@@ -179,7 +184,20 @@ window.addEventListener('storage', (event) => {
   document.dispatchEvent(new Event('radar:saves'));
 });
 
-export async function loadCatalog(kind) {
+const catalogRequests = new Map();
+
+export function loadCatalog(kind) {
+  if (!catalogRequests.has(kind)) {
+    const request = fetchCatalog(kind).catch((error) => {
+      catalogRequests.delete(kind);
+      throw error;
+    });
+    catalogRequests.set(kind, request);
+  }
+  return catalogRequests.get(kind);
+}
+
+async function fetchCatalog(kind) {
   const imports = kind === 'events' ? ['imported-events'] : ['imported-careers-a', 'imported-careers-b'];
   const batches = await Promise.all([kind, ...imports].map(async (name) => {
     const response = await fetch(`/data/${name}.json`);
