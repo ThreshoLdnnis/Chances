@@ -1,0 +1,50 @@
+:root {
+  --ink: #131210;
+  --paper: #f6f4ec;
+  --chalk: #fffcf5;
+  --lime: #c4ef49;
+  --pink: #ff7da5;
+  --violet: #7047de;
+  --line-ink: 2px solid var(--ink);
+  --print-shadow: 4px 4px var(--ink);
+  --head-font: Inter, "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --type-font: Consolas, "Microsoft YaHei", ui-monospace, monospace;
+  --graph: linear-gradient(#13121014 1px, transparent 1px), linear-gradient(90deg, #13121014 1px, transparent 1px);
+}
+html[data-studio-light="day"] .stage-backdrop,
+html[data-studio-light="dark"] .stage-backdrop { background-size: 25px 25px; }
+html[data-pack-kind="careers"][data-studio-light="day"] .stage-backdrop::after { background: #d3c0ff; }
+#binderBtn, #pityBadge, #luckBtn, .console-sep { display: none !important; }
+.brand-mark,.brand-mark.back-mark { white-space: nowrap; font-size: calc(var(--pack-w) * .091); }
+.card .card-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  min-width: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  text-overflow: clip;
+  max-width: none;
+}
+.card .card-tag { flex-shrink: 0; }
+.card .card-trait { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.day-complete {
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink);
+  background: var(--lime);
+  border: var(--line-ink);
+  padding: 6px 12px;
+  min-height: 36px;
+  box-shadow: 3px 3px var(--ink);
+  font: 700 13px/1.15 var(--type-font);
+}
+.day-complete[hidden] { display: none; }
+@media (max-width: 480px) {
+  .enroll-btn { display: none; }
+  .stage-heading h1 { font-size: clamp(20px, 6vw, 29px); }
+  .stage-heading { min-width: 0; }
+  .pool-caption { gap: 4px; }
+}

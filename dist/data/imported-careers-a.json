@@ -1,0 +1,689 @@
+[
+  {
+    "id": "sheet-sc-shanghai-markets",
+    "title": "上海环球市场暑期实习",
+    "organization": "渣打银行",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "上海",
+    "tags": [
+      "环球市场",
+      "暑期实习"
+    ],
+    "summary": "了解金融市场产品与交易团队的日常工作。面向符合中国大陆工作资格及毕业时间要求的学生。",
+    "url": "https://jobs.standardchartered.com/job/Markets-Intern-China-Shanghai-2027/61051-en_GB",
+    "type": "listing",
+    "sourceName": "渣打银行 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": "sheet-sc-hongkong-markets",
+    "title": "香港环球市场暑期实习",
+    "organization": "渣打银行",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "港澳台",
+    "city": "香港",
+    "tags": [
+      "环球市场",
+      "暑期实习"
+    ],
+    "summary": "香港环球市场 2027 年实习批次，申请前需核对当地工作许可及毕业时间要求。",
+    "url": "https://jobs.standardchartered.com/job/Markets-Intern-Hong-Kong-2027/61046-en_GB/",
+    "type": "listing",
+    "sourceName": "渣打银行 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": "sheet-qrt-quant",
+    "title": "量化研究与交易实习／校招",
+    "organization": "Qube Research & Technologies",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "全球",
+    "city": "北京／上海／香港／新加坡",
+    "tags": [
+      "量化研究",
+      "2027 批次"
+    ],
+    "summary": "量化研究和交易团队的 2027 年实习与毕业生招聘。申请表询问毕业时间、首选城市和签证需求。",
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002",
+    "type": "listing",
+    "sourceName": "Qube Research & Technologies 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-qrt-infra",
+    "title": "基础设施工程实习",
+    "organization": "Qube Research & Technologies",
+    "category": "实习",
+    "field": "软件与工程",
+    "region": "全球",
+    "city": "上海／香港／新加坡",
+    "tags": [
+      "基础设施",
+      "2027 批次"
+    ],
+    "summary": "参与量化交易所用的技术基础设施。通过官方申请表选择地点、实习时间与毕业年份。",
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749918002",
+    "type": "listing",
+    "sourceName": "Qube Research & Technologies 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-worldquant",
+    "title": "量化金融与研究招聘入口",
+    "organization": "WorldQuant",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "北京／上海",
+    "tags": [
+      "量化研究",
+      "招聘入口"
+    ],
+    "summary": "从招聘页查看量化研究相关职位与申请表。项目年份、地点和学历条件以具体岗位为准。",
+    "url": "https://www.worldquant.com/career-listing/?id=4084570006",
+    "type": "portal",
+    "sourceName": "WorldQuant 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-optiver",
+    "title": "量化交易实习项目",
+    "organization": "Optiver",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "上海",
+    "tags": [
+      "量化交易",
+      "招聘入口"
+    ],
+    "summary": "从交易实习官网了解培养方式，再按地区追踪上海办公室的机会和投递要求。",
+    "url": "https://optiver.com/join-us/students/internships/trading/",
+    "type": "portal",
+    "sourceName": "Optiver 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-jpm-seasonal",
+    "title": "中国区学期实习项目",
+    "organization": "摩根大通",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "上海／北京",
+    "tags": [
+      "学期实习",
+      "企业银行"
+    ],
+    "summary": "面向希望在学期内积累金融行业项目经验的学生。该页面介绍项目模式，招聘方向、实际城市和报名时间需点击具体岗位确认。",
+    "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/china-apprenticeship",
+    "type": "portal",
+    "sourceName": "摩根大通 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-schonfeld-cpp",
+    "title": "2027 量化 C++ 开发实习",
+    "organization": "Schonfeld",
+    "category": "实习",
+    "field": "软件与工程",
+    "region": "港澳台",
+    "city": "香港",
+    "tags": [
+      "C++",
+      "量化技术"
+    ],
+    "summary": "参与交易策略、行情处理和研究基础设施的高性能系统开发。岗位关注 C++ 和算法工程能力。",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8238451",
+    "type": "listing",
+    "sourceName": "Schonfeld 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-aqumon-entry",
+    "title": "金融科技与量化招聘入口",
+    "organization": "AQUMON",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "全球",
+    "city": "深圳／香港",
+    "tags": [
+      "金融科技",
+      "量化研究"
+    ],
+    "summary": "查看金融投资科技团队的研究与技术机会。职位和工作地点由官网更新。",
+    "url": "https://www.aqumon.com/en/about/career/",
+    "type": "portal",
+    "sourceName": "AQUMON 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-luoshu-entry",
+    "title": "量化研究招聘入口",
+    "organization": "洛书投资",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "多城市",
+    "tags": [
+      "量化研究",
+      "投递入口"
+    ],
+    "summary": "洛书投资官网提供在线职位申请入口。实习岗位和实际地点以对应招聘公告为准。",
+    "url": "https://www.luoshu.com/join-us",
+    "type": "portal",
+    "sourceName": "洛书投资 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-dbs-internships",
+    "title": "星展银行 2027 大学生实习",
+    "organization": "DBS 星展银行",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "新加坡",
+    "tags": [
+      "银行",
+      "在校生"
+    ],
+    "summary": "面向在校大学生，项目为期至少 12 周。官方页面注明 2027 年 3 月结束申请，职位按滚动方式填补。",
+    "url": "https://www.dbs.com/careers/internships/university",
+    "type": "listing",
+    "sourceName": "DBS 星展银行 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-glencore-carbon",
+    "title": "碳市场交易分析实习",
+    "organization": "Glencore 嘉能可",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "新加坡",
+    "tags": [
+      "碳市场",
+      "商品交易"
+    ],
+    "summary": "为碳业务交易团队做商业和财务分析。岗位编号 R200001794，2027 年上半年实习。",
+    "url": "https://www.glencore.com/en/careers/jobs/vacancies?jobId=R200001794",
+    "type": "listing",
+    "sourceName": "Glencore 嘉能可 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": "sheet-gresearch-quant",
+    "title": "2027 量化研究实习",
+    "organization": "G-Research",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "伦敦",
+    "tags": [
+      "量化研究",
+      "硕士／博士"
+    ],
+    "summary": "在伦敦参与量化研究项目，面向符合毕业阶段要求的定量方向硕士或博士学生。",
+    "url": "https://www.gresearch.com/vacancies/quant-research-internship/",
+    "type": "listing",
+    "sourceName": "G-Research 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-gresearch-software",
+    "title": "2027 软件工程实习",
+    "organization": "G-Research",
+    "category": "实习",
+    "field": "软件与工程",
+    "region": "海外",
+    "city": "伦敦",
+    "tags": [
+      "软件工程",
+      "金融科技"
+    ],
+    "summary": "与工程师协作开发用于量化研究的系统和工具。官网列出实习批次及对毕业时间的要求。",
+    "url": "https://www.gresearch.com/vacancies/software-engineering-intern/",
+    "type": "listing",
+    "sourceName": "G-Research 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-hrt-students",
+    "title": "学生与毕业生机会目录",
+    "organization": "Hudson River Trading",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "全球",
+    "city": "香港／新加坡／伦敦／纽约",
+    "tags": [
+      "算法开发",
+      "学生机会"
+    ],
+    "summary": "从 HRT 官网浏览算法开发、交易和工程方向的实习及毕业生机会。请按办公地点查看当前职位。",
+    "url": "https://www.hudsonrivertrading.com/student-opportunities/",
+    "type": "portal",
+    "sourceName": "Hudson River Trading 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-flow-apac",
+    "title": "2027 亚太交易实习",
+    "organization": "Flow Traders",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "全球",
+    "city": "香港／新加坡",
+    "tags": [
+      "交易",
+      "暑期实习"
+    ],
+    "summary": "亚太区交易实习为期约六周，公告列出 2027 年夏季和年末的批次。请按站点核对地点和毕业时间。",
+    "url": "https://www.flowtraders.com/careers/job-description/8102618",
+    "type": "listing",
+    "sourceName": "Flow Traders 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-deshaw-quant",
+    "title": "2027 暑期量化研究实习",
+    "organization": "D. E. Shaw",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "纽约",
+    "tags": [
+      "量化研究",
+      "暑期实习"
+    ],
+    "summary": "在纽约研究和验证量化投资想法，适合具有建模和编程能力的申请者。学历、时间与工作资格以官网为准。",
+    "url": "https://www.deshaw.com/careers/quantitative-researcher-intern-new-york-summer-2027-5890",
+    "type": "listing",
+    "sourceName": "D. E. Shaw 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-deshaw-quant-phd",
+    "title": "2027 暑期量化研究博士实习",
+    "organization": "D. E. Shaw",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "纽约",
+    "tags": [
+      "量化研究",
+      "博士在读"
+    ],
+    "summary": "纽约量化研究团队的博士生专项实习，研究统计、机器学习和其他定量方法在投资中的应用。",
+    "url": "https://www.deshaw.com/careers/quantitative-analyst-ph-d-intern-new-york-summer-2027-5891",
+    "type": "listing",
+    "sourceName": "D. E. Shaw 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-tmg-quant-trader",
+    "title": "2027 量化交易实习",
+    "organization": "TransMarket Group",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "芝加哥",
+    "tags": [
+      "统计建模",
+      "Python"
+    ],
+    "summary": "通过交易研究项目和培训接触风险分析、建模及交易信号。官网提供毕业时间和编程技能要求。",
+    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007",
+    "type": "listing",
+    "sourceName": "TransMarket Group 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-aquatic-quant-research",
+    "title": "2027 暑期量化研究实习",
+    "organization": "Aquatic Capital",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "芝加哥／伦敦",
+    "tags": [
+      "量化研究",
+      "数据建模"
+    ],
+    "summary": "参与量化研究团队的建模项目。工作地点、可接受的学位及毕业时段以官方申请页为准。",
+    "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002",
+    "type": "listing",
+    "sourceName": "Aquatic Capital 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-five-rings-careers",
+    "title": "量化交易与开发招聘目录",
+    "organization": "Five Rings",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "纽约／伦敦／阿姆斯特丹",
+    "tags": [
+      "量化交易",
+      "招聘入口"
+    ],
+    "summary": "从官方职位目录查询量化交易、软件开发和运营工程岗位，按地点及实习或全职要求筛选。",
+    "url": "https://fiverings.com/careers/",
+    "type": "portal",
+    "sourceName": "Five Rings 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-tower-internships",
+    "title": "量化交易技术实习入口",
+    "organization": "Tower Research Capital",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "纽约／芝加哥",
+    "tags": [
+      "量化开发",
+      "招聘入口"
+    ],
+    "summary": "官方实习介绍和职位入口，供寻找量化研究、交易与工程相关机会。班次和地点随岗位发布更新。",
+    "url": "https://tower-research.com/internships/",
+    "type": "portal",
+    "sourceName": "Tower Research Capital 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-akuna-careers",
+    "title": "衍生品交易与技术职位",
+    "organization": "Akuna Capital",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "芝加哥",
+    "tags": [
+      "衍生品",
+      "招聘入口"
+    ],
+    "summary": "从 Akuna 招聘站按部门和地区查看实习机会，具体毕业时间及美国工作资格要求见各职位。",
+    "url": "https://akunacapital.com/careers/",
+    "type": "portal",
+    "sourceName": "Akuna Capital 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "sheet-wells-fargo-ib-mba",
+    "title": "2027 投资银行暑期实习（MBA）",
+    "organization": "Wells Fargo 富国银行",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "海外",
+    "city": "纽约／芝加哥／休斯敦／夏洛特等",
+    "tags": [
+      "投资银行",
+      "MBA"
+    ],
+    "summary": "面向预计在 2027 年 12 月至 2028 年 6 月毕业的 MBA 学生，参与投资银行项目。工作地点及雇佣资格见官方公告。",
+    "url": "https://www.wellsfargojobs.com/en/jobs/r-568617/2027-investment-banking-summer-associate-program-early-careers/",
+    "type": "listing",
+    "sourceName": "Wells Fargo 富国银行 招聘",
+    "provenance": "用户资料 · 全球量化与金融实习核查",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-mckinsey-ba",
+    "title": "商业分析师实习",
+    "organization": "麦肯锡",
+    "category": "实习",
+    "field": "运营与商业",
+    "region": "中国大陆",
+    "city": "上海／北京／深圳",
+    "tags": [
+      "咨询",
+      "商业分析"
+    ],
+    "summary": "麦肯锡商业分析师实习申请入口。实习生参与客户项目、梳理问题与开展研究；中国各办公室开放时间请在申请页面核对。",
+    "url": "https://www.mckinsey.com/careers/search-jobs/jobs/businessanalystintern-15275",
+    "type": "portal",
+    "sourceName": "麦肯锡 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-bdo-audit",
+    "title": "审计、税务与咨询实习入口",
+    "organization": "立信会计师事务所",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "上海／北京／广州／深圳／南京",
+    "tags": [
+      "审计",
+      "财税"
+    ],
+    "summary": "事务所官网设有在校生实习入口，可查看不同分所的审计、税务和咨询实践机会。",
+    "url": "https://www.bdo.com.cn/careers",
+    "type": "portal",
+    "sourceName": "立信会计师事务所 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-zhcpa-audit",
+    "title": "财税与咨询招聘入口",
+    "organization": "中汇会计师事务所",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "上海／北京／南京／广州／杭州／深圳／苏州",
+    "tags": [
+      "财税",
+      "咨询"
+    ],
+    "summary": "从中汇校园招聘入口查询审计、税务、内控与风险咨询等方向，具体实习岗位及地点以职位筛选结果为准。",
+    "url": "https://www.zhcpa.cn/join/campus.html",
+    "type": "portal",
+    "sourceName": "中汇会计师事务所 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-arcsoft-vision",
+    "title": "视觉技术与产品实习入口",
+    "organization": "虹软科技",
+    "category": "实习",
+    "field": "AI 与数据",
+    "region": "中国大陆",
+    "city": "杭州",
+    "tags": [
+      "计算机视觉",
+      "影像"
+    ],
+    "summary": "通过虹软官网了解实习生项目与投递方式。查询岗位时可关注影像、视觉算法以及相关的产品研发方向。",
+    "url": "https://www.arcsoft.com.cn/job/CadetIntroduce.html",
+    "type": "portal",
+    "sourceName": "虹软科技 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-kuro-data-test",
+    "title": "大数据测试实习",
+    "organization": "库洛游戏",
+    "category": "实习",
+    "field": "软件与工程",
+    "region": "中国大陆",
+    "city": "广州",
+    "tags": [
+      "数据平台",
+      "质量保障"
+    ],
+    "summary": "参与游戏数据平台的质量保障工作，并协助完成相关测试。岗位面向计算机相关专业本科及以上在校学生。",
+    "url": "https://kurogame.jobs.feishu.cn/campus/position/7704895966915168575/detail",
+    "type": "listing",
+    "sourceName": "库洛游戏 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-kuro-technical-art",
+    "title": "游戏技术与美术实习入口",
+    "organization": "库洛游戏",
+    "category": "实习",
+    "field": "产品与设计",
+    "region": "中国大陆",
+    "city": "广州",
+    "tags": [
+      "游戏制作",
+      "技术美术"
+    ],
+    "summary": "招聘目录提供日常实习分类，可浏览技术美术、演出灯光、游戏开发和内容运营等岗位。",
+    "url": "https://kurogame.jobs.feishu.cn/campus/position",
+    "type": "portal",
+    "sourceName": "库洛游戏 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-kuro-finance",
+    "title": "财务实习",
+    "organization": "库洛游戏",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "广州",
+    "tags": [
+      "财务",
+      "游戏行业"
+    ],
+    "summary": "在游戏公司财务团队参与财务业务，岗位面向 27 届及 28 届财经类本科及以上学生。详情见官方职位页。",
+    "url": "https://kurogame.jobs.feishu.cn/campus/position/7703791481353914634/detail",
+    "type": "listing",
+    "sourceName": "库洛游戏 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-bilibili-vision",
+    "title": "多模态与音视频算法实习入口",
+    "organization": "哔哩哔哩",
+    "category": "实习",
+    "field": "AI 与数据",
+    "region": "中国大陆",
+    "city": "上海／北京",
+    "tags": [
+      "多模态",
+      "视频生成"
+    ],
+    "summary": "从哔哩哔哩招聘站的实习列表搜索音视频生成、数据工程和训练框架等方向。可在职位页确认城市和任职要求。",
+    "url": "https://jobs.bilibili.com/campus/positions?name=-bilibili&page=1&type=0",
+    "type": "portal",
+    "sourceName": "哔哩哔哩 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-hsbc-china",
+    "title": "中国内地学生项目入口",
+    "organization": "汇丰中国",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "上海／北京／广州／深圳",
+    "tags": [
+      "银行",
+      "学生项目"
+    ],
+    "summary": "从汇丰中国内地职业发展页面进入学生及毕业生项目，按业务和办公室查询是否有可申请机会。",
+    "url": "https://www.about.hsbc.com.cn/zh-cn/careers",
+    "type": "portal",
+    "sourceName": "汇丰中国 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-siliconflow-ai",
+    "title": "AI 基础设施实习与校招",
+    "organization": "硅基流动",
+    "category": "实习",
+    "field": "AI 与数据",
+    "region": "中国大陆",
+    "city": "北京",
+    "tags": [
+      "推理引擎",
+      "模型系统"
+    ],
+    "summary": "官方招募公告介绍模型推理、算力调度等研发方向，并列出校招和实习申请方式。该入口汇集方向，具体岗位要求请向发布方核对。",
+    "url": "https://www.siliconflow.cn/news/56472fa4-aaf6-4bbe-8a1e-140fa2558b7f",
+    "type": "portal",
+    "sourceName": "硅基流动 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-sohu-intern",
+    "title": "开发、产品与运营招聘入口",
+    "organization": "搜狐集团",
+    "category": "实习",
+    "field": "运营与商业",
+    "region": "中国大陆",
+    "city": "北京",
+    "tags": [
+      "产品运营",
+      "内容科技"
+    ],
+    "summary": "从搜狐招聘官网进入招聘项目，查看开发、产品与内容运营等领域的岗位。可在具体公告核对当前实习名额。",
+    "url": "https://hr.sohu.com/",
+    "type": "portal",
+    "sourceName": "搜狐集团 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  },
+  {
+    "id": "city-sheet-zs-consulting",
+    "title": "医疗健康咨询与商业分析招聘入口",
+    "organization": "ZS 致盛咨询",
+    "category": "实习",
+    "field": "运营与商业",
+    "region": "中国大陆",
+    "city": "上海",
+    "tags": [
+      "咨询",
+      "医疗健康"
+    ],
+    "summary": "ZS 招聘站可按地区和团队查看咨询、项目交付与平台产品机会。上海实习批次、资格及投递窗口以落地职位页为准。",
+    "url": "https://www.zs.com/careers",
+    "type": "portal",
+    "sourceName": "ZS 致盛咨询 招聘",
+    "provenance": "用户资料 · 七市实习岗位筛选",
+    "checkedAt": "2026-12-07"
+  }
+]

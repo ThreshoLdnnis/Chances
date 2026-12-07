@@ -1,0 +1,453 @@
+[
+  {
+    "id": "apple-ai-finance-intern",
+    "title": "应用 AI 与软件工程实习",
+    "organization": "Apple",
+    "category": "实习",
+    "field": "AI 与数据",
+    "region": "中国大陆",
+    "city": "上海",
+    "tags": [
+      "应用 AI",
+      "财务科技"
+    ],
+    "summary": "苹果财务共享服务团队发布的实习，方向为应用 AI 与软件工程。工作地点为上海，岗位编号为 200691508-3715。",
+    "url": "https://jobs.apple.com/en-sg/details/200691508-3715/apple-applied-ai-software-engineering-intern-finance-gbs-shanghai",
+    "type": "listing",
+    "sourceName": "Apple 招聘"
+  },
+  {
+    "id": "apple-ipad-design-intern",
+    "title": "iPad 产品设计实习",
+    "organization": "Apple",
+    "category": "实习",
+    "field": "硬件与制造",
+    "region": "中国大陆",
+    "city": "深圳",
+    "tags": [
+      "产品工程",
+      "硬件设计"
+    ],
+    "summary": "参与苹果设备硬件设计，与跨职能团队协作开发并集成硬件方案。岗位编号为 200663491-3435。",
+    "url": "https://jobs.apple.com/en-sg/details/200663491-3435/ipad-product-design-intern",
+    "type": "listing",
+    "sourceName": "Apple 招聘"
+  },
+  {
+    "id": "dji-service-ops-intern",
+    "title": "服务站点运营实习",
+    "organization": "DJI 大疆",
+    "category": "实习",
+    "field": "运营与商业",
+    "region": "中国大陆",
+    "city": "深圳",
+    "tags": [
+      "数据分析",
+      "客户服务"
+    ],
+    "summary": "跟进服务站点的工单量、满意度和处理时效，参与分析异常及改善流程。可在大疆实习职位页搜索「服务站点运营」核对该岗位。",
+    "url": "https://apply.careers.dji.com/social-recruitment/dji/168240?locale=zh-CN",
+    "type": "listing",
+    "sourceName": "大疆实习招聘"
+  },
+  {
+    "id": "cern-openlab-summer-2027",
+    "title": "CERN openlab 2027 暑期学生项目",
+    "organization": "欧洲核子研究中心",
+    "category": "实习",
+    "field": "科研与教育",
+    "region": "海外",
+    "city": "日内瓦",
+    "tags": [
+      "科学计算",
+      "暑期项目"
+    ],
+    "summary": "在 CERN 计算团队参与科学或技术项目，包含讲座和设施参观。适合暑期前已完成至少六学期相关学业、仍在读的本科或硕士学生，官网注明按日内瓦时间截止。",
+    "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+    "type": "listing",
+    "sourceName": "CERN 招聘",
+    "deadline": "2027-01-21",
+    "start": "2027-06-21"
+  },
+  {
+    "id": "hkstp-summer-2027",
+    "title": "香港科技园 2027 暑期实习计划",
+    "organization": "香港科技园公司",
+    "category": "实习",
+    "field": "科研与教育",
+    "region": "港澳台",
+    "city": "香港",
+    "tags": [
+      "暑期项目",
+      "跨专业"
+    ],
+    "summary": "面向不同专业的大学生，预计 2027 年 7 至 8 月开展约八周实习。申请于香港时间 2 月 14 日中午截止。",
+    "url": "https://www.hkstp.org/en/talent/early-career-and-internship/hkstp-internship-programme",
+    "type": "listing",
+    "sourceName": "香港科技园",
+    "deadline": "2027-02-14"
+  },
+  {
+    "id": "jane-street-trading-intern-hk",
+    "title": "量化交易实习",
+    "organization": "Jane Street",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "港澳台",
+    "city": "香港",
+    "tags": [
+      "量化交易",
+      "统计建模"
+    ],
+    "summary": "与量化交易员学习识别市场信号、分析策略并完成模拟交易。官网列出了实习周期和岗位申请入口。",
+    "url": "https://www.janestreet.com/join-jane-street/position/8623733002/",
+    "type": "listing",
+    "sourceName": "Jane Street 招聘"
+  },
+  {
+    "id": "citadel-quant-research-intern-asia",
+    "title": "量化研究分析师实习",
+    "organization": "Citadel",
+    "category": "实习",
+    "field": "金融与量化",
+    "region": "港澳台",
+    "city": "香港／新加坡",
+    "tags": [
+      "量化研究",
+      "本科／硕士"
+    ],
+    "summary": "岗位面向数学、统计、物理、计算机等定量背景的本科或硕士学生，与研究团队分析数据并研究量化策略。官网列出的地点还包括新加坡。",
+    "url": "https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-asia/",
+    "type": "listing",
+    "sourceName": "Citadel 招聘"
+  },
+  {
+    "id": "kpmg-design-intern-sg",
+    "title": "Digital Village 设计实习",
+    "organization": "KPMG 新加坡",
+    "category": "实习",
+    "field": "产品与设计",
+    "region": "海外",
+    "city": "新加坡",
+    "tags": [
+      "体验设计",
+      "咨询"
+    ],
+    "summary": "参与咨询团队的数字体验设计，包括理解用户问题和把想法转为设计方案。招聘公告所列实习周期为 2027 年 1 至 6 月。",
+    "url": "https://careers.kpmg.com.sg/job/Advisory-Consulting%2C-Digital-Village-%28Design%29-Off-Cycle-Internship-%28Jan-2027-to-Jun-2027%29/58775244/",
+    "type": "listing",
+    "sourceName": "KPMG 新加坡招聘"
+  },
+  {
+    "id": "keppel-ux-intern-sg",
+    "title": "UX/UI 设计实习",
+    "organization": "Keppel",
+    "category": "实习",
+    "field": "产品与设计",
+    "region": "海外",
+    "city": "新加坡",
+    "tags": [
+      "UX/UI",
+      "交互原型"
+    ],
+    "summary": "为移动端、网页和企业内部系统设计体验与原型。招聘公告所列实习周期为 2027 年 6 至 12 月。",
+    "url": "https://keppel.wd3.myworkdayjobs.com/KeppelCareers/job/Singapore/XMLNAME--Keppel-Internship-Programme-2027--Intern--UX-UI--June---Dec-2027-_10016308",
+    "type": "listing",
+    "sourceName": "Keppel 招聘"
+  },
+  {
+    "id": "tsmc-dna-internship-2027",
+    "title": "2027 DNA 半导体实习",
+    "organization": "台积电",
+    "category": "实习",
+    "field": "硬件与制造",
+    "region": "港澳台",
+    "city": "中国台湾",
+    "tags": [
+      "半导体",
+      "制程研发"
+    ],
+    "summary": "计划面向学生，涵盖半导体制程研发、制造及信息技术等方向。申请入口指向官方职位 22835，各方向与地点见职位原文。",
+    "url": "https://careers.tsmc.com/de_DE/careers/JobDetail?jobId=22835&source=External+Career+Site",
+    "type": "listing",
+    "sourceName": "台积电招聘"
+  },
+  {
+    "id": "alibaba-campus-intern",
+    "title": "研究型与日常实习",
+    "organization": "阿里巴巴",
+    "category": "实习",
+    "field": "AI 与数据",
+    "region": "中国大陆",
+    "city": "多城市",
+    "tags": [
+      "日常实习",
+      "在校生"
+    ],
+    "summary": "校园招聘站的学生实习入口，同时提供研究型和日常实习。可进入职位列表按方向及城市查看当前岗位。",
+    "url": "https://campus-talent.alibaba.com/",
+    "type": "portal",
+    "sourceName": "阿里巴巴校园招聘"
+  },
+  {
+    "id": "mihoyo-campus-intern",
+    "title": "游戏行业实习",
+    "organization": "米哈游",
+    "category": "实习",
+    "field": "产品与设计",
+    "region": "中国大陆",
+    "city": "多城市",
+    "tags": [
+      "游戏开发",
+      "美术与设计"
+    ],
+    "summary": "从官方招聘页进入校园招聘及实习栏目，浏览游戏研发、美术、策划等方向的机会。",
+    "url": "https://jobs.mihoyo.com/",
+    "type": "portal",
+    "sourceName": "米哈游招聘"
+  },
+  {
+    "id": "deepseek-careers",
+    "title": "大模型与核心系统招聘",
+    "organization": "DeepSeek",
+    "category": "工作",
+    "field": "AI 与数据",
+    "region": "中国大陆",
+    "city": "北京／杭州",
+    "tags": [
+      "大模型",
+      "AI 基础设施"
+    ],
+    "summary": "官方职位页列有 Agent 平台、预训练数据、核心系统和模型研究等方向。岗位地点和工作性质以职位页面为准。",
+    "url": "https://talent.deepseek.com/",
+    "type": "portal",
+    "sourceName": "DeepSeek 招聘"
+  },
+  {
+    "id": "huawei-campus-2027",
+    "title": "2027 届校园招聘",
+    "organization": "华为",
+    "category": "工作",
+    "field": "硬件与制造",
+    "region": "中国大陆",
+    "city": "多城市",
+    "tags": [
+      "应届生",
+      "研发"
+    ],
+    "summary": "官方校园招聘入口按职类和地区提供应届生机会，可浏览计算、通信及其他研发方向。毕业时间要求见官网说明。",
+    "url": "https://career.huawei.com/cn/campus-recruitment",
+    "type": "portal",
+    "sourceName": "华为校园招聘"
+  },
+  {
+    "id": "dji-campus-engineering",
+    "title": "2027 届拓疆者工程岗位",
+    "organization": "DJI 大疆",
+    "category": "工作",
+    "field": "软件与工程",
+    "region": "中国大陆",
+    "city": "深圳／上海／北京",
+    "tags": [
+      "应届生",
+      "嵌入式",
+      "空间智能"
+    ],
+    "summary": "热招页汇集空间智能操作系统、端侧 AI、后端开发等校招岗位，并提供各职位投递通道。",
+    "url": "https://careers.dji.com/zh-CN/campus/hot-jobs?source=campus_hotjobs",
+    "type": "portal",
+    "sourceName": "大疆校园招聘"
+  },
+  {
+    "id": "ubiquant-recruitment",
+    "title": "量化研究与工程职位",
+    "organization": "九坤投资",
+    "category": "工作",
+    "field": "金融与量化",
+    "region": "中国大陆",
+    "city": "多城市",
+    "tags": [
+      "量化研究",
+      "校招"
+    ],
+    "summary": "九坤官网提供校园招聘和社会招聘入口，供查找量化投研、交易系统和技术岗位。",
+    "url": "https://www.ubiquant.com/website/career",
+    "type": "portal",
+    "sourceName": "九坤投资招聘"
+  },
+  {
+    "id": "accenture-swe-fresh-diploma-sg",
+    "title": "初级软件工程师毕业生项目",
+    "organization": "埃森哲新加坡",
+    "category": "工作",
+    "field": "软件与工程",
+    "region": "海外",
+    "city": "新加坡",
+    "tags": [
+      "毕业生项目",
+      "云工程"
+    ],
+    "summary": "为持有相关文凭的新毕业生设置的软件工程岗位，涉及应用开发、云端工程及运维。学历要求和招聘资格请查看官网。",
+    "url": "https://www.accenture.com/sg-en/careers/jobdetails?id=R00235738_en",
+    "type": "listing",
+    "sourceName": "埃森哲招聘"
+  },
+  {
+    "id": "cern-superconducting-swe",
+    "title": "超导磁体软件工程师",
+    "organization": "欧洲核子研究中心",
+    "category": "工作",
+    "field": "软件与工程",
+    "region": "海外",
+    "city": "日内瓦",
+    "tags": [
+      "科研软件",
+      "Python",
+      "数据库"
+    ],
+    "summary": "维护超导磁体测试数据系统，并使用 Python 和 Jupyter 开发分析工具。招聘有 CERN 成员国或准成员国国籍限制，按日内瓦时间截止。",
+    "url": "https://careers.cern/jobs/software-engineer-for-superconducting-magnets/",
+    "type": "listing",
+    "sourceName": "CERN 招聘",
+    "deadline": "2026-12-20",
+    "start": "2027-03-01"
+  },
+  {
+    "id": "jane-street-trading-job-hk",
+    "title": "量化交易员",
+    "organization": "Jane Street",
+    "category": "工作",
+    "field": "金融与量化",
+    "region": "港澳台",
+    "city": "香港",
+    "tags": [
+      "量化交易",
+      "研究"
+    ],
+    "summary": "香港办公室的量化交易职位，与研究和技术团队合作，分析市场数据、建立模型并研究交易策略。",
+    "url": "https://www.janestreet.com/join-jane-street/position/4839146002/",
+    "type": "listing",
+    "sourceName": "Jane Street 招聘"
+  },
+  {
+    "id": "tencent-campus-jobs",
+    "title": "腾讯校园招聘入口",
+    "organization": "腾讯",
+    "category": "工作",
+    "field": "产品与设计",
+    "region": "中国大陆",
+    "city": "多城市",
+    "tags": [
+      "校招",
+      "产品",
+      "技术"
+    ],
+    "summary": "可在腾讯校招官网查看应届岗位、招聘项目与流程，并以职位页核对所在城市和申请要求。",
+    "url": "https://join.qq.com/",
+    "type": "portal",
+    "sourceName": "腾讯校招"
+  },
+  {
+    "id": "openeuler-sig",
+    "title": "openEuler 兴趣小组协作",
+    "organization": "openEuler 社区",
+    "category": "团队项目",
+    "field": "软件与工程",
+    "region": "中国大陆",
+    "city": "线上",
+    "tags": [
+      "开源协作",
+      "操作系统"
+    ],
+    "summary": "从社区贡献指南选择兴趣小组，与维护者沟通任务，可从反馈问题、文档或软件包维护入手。",
+    "url": "https://www.openeuler.org/zh/community/contribution/detail.html",
+    "type": "portal",
+    "sourceName": "openEuler 社区"
+  },
+  {
+    "id": "google-summer-of-code",
+    "title": "Google Summer of Code 项目协作",
+    "organization": "Google 开源团队",
+    "category": "团队项目",
+    "field": "软件与工程",
+    "region": "全球",
+    "city": "线上",
+    "tags": [
+      "开源导师",
+      "项目提案"
+    ],
+    "summary": "跟随开源组织的导师完成项目，可先阅读参与流程并了解组织的技术方向。2027 批次申请日期以官方时间表后续更新为准。",
+    "url": "https://summerofcode.withgoogle.com/how-it-works/",
+    "type": "portal",
+    "sourceName": "Google Summer of Code"
+  },
+  {
+    "id": "cncf-mentorship",
+    "title": "CNCF 云原生导师项目",
+    "organization": "云原生计算基金会",
+    "category": "团队项目",
+    "field": "软件与工程",
+    "region": "全球",
+    "city": "线上",
+    "tags": [
+      "开源导师",
+      "云原生"
+    ],
+    "summary": "通过 CNCF 导师计划入口了解社区任务，按各批次查看云原生项目、技术栈和可申请名额。",
+    "url": "https://www.cncf.io/people/mentorship/",
+    "type": "portal",
+    "sourceName": "CNCF"
+  },
+  {
+    "id": "apache-airflow-community",
+    "title": "Apache Airflow 社区协作",
+    "organization": "Apache 软件基金会",
+    "category": "团队项目",
+    "field": "AI 与数据",
+    "region": "全球",
+    "city": "线上",
+    "tags": [
+      "开源协作",
+      "数据工程"
+    ],
+    "summary": "通过官方社区入口加入开发频道、与现有贡献者交流，从文档、问题反馈或工作流相关功能开始协作。",
+    "url": "https://airflow.apache.org/community/",
+    "type": "portal",
+    "sourceName": "Apache Airflow"
+  },
+  {
+    "id": "apache-non-code-projects",
+    "title": "Apache 文档与本地化协作",
+    "organization": "Apache 软件基金会",
+    "category": "团队项目",
+    "field": "产品与设计",
+    "region": "全球",
+    "city": "线上",
+    "tags": [
+      "非代码参与",
+      "翻译",
+      "文档"
+    ],
+    "summary": "跟随项目组完善文档、翻译内容或参与社区维护。指南说明如何找到有需求的项目团队并联系维护者。",
+    "url": "https://community.apache.org/contributors/non-code.html",
+    "type": "portal",
+    "sourceName": "Apache 社区发展"
+  },
+  {
+    "id": "openatom-project-catalog",
+    "title": "开放原子开源项目目录",
+    "organization": "开放原子开源基金会",
+    "category": "团队项目",
+    "field": "软件与工程",
+    "region": "中国大陆",
+    "city": "线上",
+    "tags": [
+      "国产开源",
+      "项目社区"
+    ],
+    "summary": "按目录浏览基金会项目，找到大模型、操作系统、工业软件等方向的社区，再到对应项目仓库查看参与方式。",
+    "url": "https://www.openatom.org/projects",
+    "type": "portal",
+    "sourceName": "开放原子开源基金会"
+  }
+]

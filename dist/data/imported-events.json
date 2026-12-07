@@ -1,0 +1,3367 @@
+[
+  {
+    "id": "city-2026-skill-2026-11-a3ny",
+    "title": "2026华为开发者大赛·小红书Skill创新赛",
+    "organization": "华为",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "应用开发",
+      "华为云",
+      "小红书"
+    ],
+    "summary": "华为与小红书联合举办，参赛者用华为云码道CodeArts或果办OfficeAce开发可复用的Skill作品，经初赛、联合评审后线下决赛答辩。",
+    "url": "https://developer.huaweicloud.com/competition/information/1300000350/introduction",
+    "start": "2026-11-16",
+    "end": "2026-12-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-skill-2026-11-a3ny",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-24"
+  },
+  {
+    "id": "city-s3-2026-12-517b",
+    "title": "知乎黑客松 S3 · 湾区共创季",
+    "organization": "知乎",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "高校",
+      "出海",
+      "产品"
+    ],
+    "summary": "知乎主办的全球青年开发者 AI 黑客松，设知识探索、陪伴交互、出海三条赛道，线上开发提交，决赛在深圳路演。",
+    "url": "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3",
+    "start": "2026-12-05",
+    "end": "2026-12-19",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/s3-2026-12-517b",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-ai-2026-11-n9k5",
+    "title": "荣耀·英特尔 AI 智造创新赛",
+    "organization": "荣耀、英特尔",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "智能体",
+      "高校",
+      "硬件"
+    ],
+    "summary": "荣耀与英特尔面向全国高校学生举办的AI创新赛，分创意分享与YOYO Claw智能体开发两赛道，优秀团队赴线下答辩决赛。",
+    "url": "https://www.honor.com/cn/ai-smart-innovation-challenge/",
+    "start": "2026-11-22",
+    "end": "2026-12-20",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-2026-11-n9k5",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-22"
+  },
+  {
+    "id": "city-hackathon-2026-08-yp6i",
+    "title": "第三届「兴智杯」全国人工智能创新应用大赛",
+    "organization": "中国信通院、深圳市人工智能产业办公室、龙岗区政府",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "应用开发",
+      "全国赛",
+      "政企合作"
+    ],
+    "summary": "中国信通院与深圳龙岗区政府等主办的国家级AI创新应用大赛，设大模型智能体、具身智能等赛题，初赛线上、12月深圳龙岗总决赛。",
+    "url": "http://www.aiinnovation.com.cn/",
+    "start": "2026-08-31",
+    "end": "2026-12-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackathon-2026-08-yp6i",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-05"
+  },
+  {
+    "id": "city-aiy-hack-league-ai-2026-10-i6wc",
+    "title": "AIY HACK LEAGUE 全球青年 AI 创客马拉松",
+    "organization": "AIY HACK LEAGUE",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "青少年",
+      "AI",
+      "项目制学习"
+    ],
+    "summary": "面向 4–12 年级学生的线上 AI 创客马拉松，不要求编程背景，围绕科学工程、商业、人文、文化创意四个方向用 AI 做出可演示的项目；12 月 10 日组队截止。",
+    "url": "https://www.webloom.cn/api/s/AIY_2027",
+    "start": "2026-10-15",
+    "end": "2026-12-24",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/aiy-hack-league-ai-2026-10-i6wc",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-07"
+  },
+  {
+    "id": "city-x-layer-tapeout-accelerate-2026-10-e7go",
+    "title": "X Layer × TapeOut Accelerate 黑客松",
+    "organization": "OKX X Layer",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "Web3",
+      "区块链",
+      "X Layer",
+      "TapeOut"
+    ],
+    "summary": "OKX 旗下 X Layer 与 TapeOut 合办的线上黑客松，用 TapeOut 协议在 X Layer 上开发链上应用，入围团队参加线下 Demo Day。",
+    "url": "https://web3.okx.com/xlayer/build-x-series",
+    "start": "2026-10-16",
+    "end": "2026-12-07",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/x-layer-tapeout-accelerate-2026-10-e7go",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-07"
+  },
+  {
+    "id": "city-slay-hacks-2026-2026-11-k9ku",
+    "title": "SLAY HACKS 2026",
+    "organization": "主办方待确认",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "学生",
+      "线上",
+      "新手友好"
+    ],
+    "summary": "面向全球学生的线上AI黑客松，参赛者在一个月内用AI做出可运行原型，按创新性、技术实现与真实影响评审。",
+    "url": "https://slayy-hacks.devpost.com/",
+    "start": "2026-11-07",
+    "end": "2026-12-07",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/slay-hacks-2026-2026-11-k9ku",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-07"
+  },
+  {
+    "id": "city-ai-nas-skills-2026-11-mple",
+    "title": "绿联首届黑客松挑战赛 · AI NAS「Skills 生态共创计划」",
+    "organization": "绿联科技",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "硬件",
+      "AI",
+      "NAS",
+      "开发者",
+      "智能硬件"
+    ],
+    "summary": "绿联科技联合希捷科技发起的首届黑客松，邀请开发者围绕 AI NAS 的 Skills 生态，在四条赛道中开发可运行的 Skill 作品，入围后由官方提供设备远程实机验证。",
+    "url": "https://hackathon.ugnas.com/",
+    "start": "2026-11-09",
+    "end": "2027-01-09",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-nas-skills-2026-11-mple",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-07"
+  },
+  {
+    "id": "city-zyrelyx-global-ai-hackathon-2026-12-n6dz",
+    "title": "Zyrelyx Global AI Hackathon",
+    "organization": "Zyrelyx",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "开放主题",
+      "Web"
+    ],
+    "summary": "为期一周的线上AI工程冲刺赛，参赛者需构建并部署AI智能体、多智能体编排系统或实用AI应用，由独立评审团异步评审。",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "start": "2026-12-01",
+    "end": "2026-12-07",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/zyrelyx-global-ai-hackathon-2026-12-n6dz",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-buildgood-ramadan-global-buildathon-2026-12-pvc7",
+    "title": "BuildGood Ramadan Global Buildathon",
+    "organization": "LaunchGood",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "公益",
+      "零代码",
+      "新手友好"
+    ],
+    "summary": "LaunchGood 与 Replit 合办的免费线上构建活动，五天用 AI 工具或写代码做出解决斋月实际需求的可用应用，设五个赛道，首轮 AI 初筛、决赛人工评审。",
+    "url": "https://build.launchgood.com/",
+    "start": "2026-12-07",
+    "end": "2026-12-11",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/buildgood-ramadan-global-buildathon-2026-12-pvc7",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-reddit-s-game-of-the-day-hackathon-2026-11-3ms9",
+    "title": "Reddit’s Game of the Day Hackathon",
+    "organization": "reddit",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "游戏"
+    ],
+    "summary": "Reddit 主办的线上黑客松，开发者用 Devvit 平台构建每日小游戏，总奖金 3.5 万美元。",
+    "url": "https://redditgameofday2026.devpost.com/",
+    "start": "2026-11-11",
+    "end": "2026-12-08",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/reddit-s-game-of-the-day-hackathon-2026-11-3ms9",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-2026-ai-2026-11-h85y",
+    "title": "2026 游点灵全国 AI 游戏创作大赛",
+    "organization": "腾讯游戏、深圳南山区",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "游戏",
+      "创作大赛",
+      "新手友好"
+    ],
+    "summary": "腾讯游戏与深圳南山区合办的全国 AI 游戏创作大赛，参赛者用游点灵平台以文字生成 2D/3D 游戏作品，按人气与评委评分评奖。",
+    "url": "https://craft.qq.com/chat",
+    "start": "2026-11-24",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-ai-2026-11-h85y",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-08"
+  },
+  {
+    "id": "city-vibe-coding-2026-11-tp5r",
+    "title": "小米浏览器 Vibe Coding 大赛",
+    "organization": "小米浏览器",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "浏览器扩展",
+      "Web",
+      "新手友好"
+    ],
+    "summary": "小米浏览器主办的线上 Vibe Coding 大赛，用 AI 编写网页互动小应用或浏览器扩展，在小米浏览器中运行并提交，按用户投票评奖。",
+    "url": "https://vibe-coding.browser.miui.com/",
+    "start": "2026-11-25",
+    "end": "2026-12-08",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/vibe-coding-2026-11-tp5r",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-08"
+  },
+  {
+    "id": "city-agent-games-main-street-edition-2026-12-idtm",
+    "title": "Agent Games: Main Street Edition",
+    "organization": "Agentplace",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Agent",
+      "零售",
+      "新手友好"
+    ],
+    "summary": "Agentplace 主办的 72 小时线上黑客松，参赛者选一家真实英语小商家，用平台模板为其搭建能答疑、推荐并促成预约或下单的 AI 导购 Agent。",
+    "url": "https://luma.com/vg2hvdre",
+    "start": "2026-12-04",
+    "end": "2026-12-07",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/agent-games-main-street-edition-2026-12-idtm",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hackthefashion-global-26-2026-12-v83h",
+    "title": "HackTheFashion Global'26",
+    "organization": "AI SKILLS LAB KIET",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AR/VR",
+      "新手友好",
+      "AI"
+    ],
+    "summary": "面向全球学生的线上黑客松，参赛者基于虚拟试穿 API 构建时尚购物、穿搭或可持续时尚应用，设三个赛道，奖金 1 万美元。",
+    "url": "https://hackthefashion-global-26.devpost.com/",
+    "start": "2026-12-08",
+    "end": "2026-12-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackthefashion-global-26-2026-12-v83h",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-build-your-first-ai-app-2026-10-aerb",
+    "title": "Build Your First AI App",
+    "organization": "Yasir Insights",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "教育",
+      "AI",
+      "Web"
+    ],
+    "summary": "Yasir Insights 主办的线上新手友好 AI 黑客松，30 天内用 AI 做出聊天机器人、文档问答等可运行应用，学生可免费参加。",
+    "url": "https://build-your-first-ai-app.devpost.com/",
+    "start": "2026-10-27",
+    "end": "2026-12-09",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/build-your-first-ai-app-2026-10-aerb",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-concordium-trusted-agents-hackathon-2026-11-f4qv",
+    "title": "Concordium Trusted Agents Hackathon",
+    "organization": "Concordium、Encode Club",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Web3",
+      "智能体",
+      "区块链"
+    ],
+    "summary": "Concordium 与 Encode Club 合办的六周免费线上黑客松，为已有 AI 智能体加上真人验证徽章、链上登记与自主支付能力。",
+    "url": "https://www.concordium.com/article/concordium-trusted-agents-hackathon-encode-club",
+    "start": "2026-11-02",
+    "end": "2026-12-09",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/concordium-trusted-agents-hackathon-2026-11-f4qv",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": "city-build-with-cmc-api-hackathon-round-2-2026-11-tv5b",
+    "title": "Build with CMC: API Hackathon, Round 2",
+    "organization": "CoinMarketCap",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "API",
+      "Web3",
+      "加密数据",
+      "线上"
+    ],
+    "summary": "CoinMarketCap 主办的第二轮 CMC API 线上黑客松，三周内用加密市场数据 API 做出可运行工具，设四条赛道，全球 18 岁以上开发者可单人参赛或组队参加。",
+    "url": "https://coinmarketcap.com/api/resources/api-hackathon-2026-11/",
+    "start": "2026-11-18",
+    "end": "2026-12-09",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/build-with-cmc-api-hackathon-round-2-2026-11-tv5b",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": "city-blind-spot-hackathon-2026-2026-12-o8ku",
+    "title": "Blind Spot Hackathon 2026",
+    "organization": "Non-Trivial 校友",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "青少年",
+      "社会创新",
+      "线上",
+      "24小时"
+    ],
+    "summary": "Non-Trivial 校友发起的 24 小时线上黑客松，面向全球 14–20 岁大学前青少年，围绕“重要却无人关注”的问题做出可运行作品。",
+    "url": "https://www.blindspothack.io/",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/blind-spot-hackathon-2026-2026-12-o8ku",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": "city-spark-x2-5-2026-09-2kjv",
+    "title": "Spark-X2.5 端侧模型创新挑战赛",
+    "organization": "科大讯飞 iFLYTEK AI 开发者大赛·词元星火",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "硬件",
+      "AI",
+      "端侧模型",
+      "大模型",
+      "软硬件",
+      "开发者大赛"
+    ],
+    "summary": "科大讯飞开发者大赛应用赛，要求用官方开源的 Spark-X2.5 端侧模型，做出能在手机、开发板、机器人等设备上真实运行的软硬件应用原型。",
+    "url": "https://challenge.xfyun.cn/topic/info?type=Spark-X25",
+    "start": "2026-09-11",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/spark-x2-5-2026-09-2kjv",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-10"
+  },
+  {
+    "id": "city-safeiot-hackathon-2026-11-784p",
+    "title": "SafeIoT Hackathon",
+    "organization": "NSF 资助的 SafeIoT 中心",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "硬件",
+      "IoT",
+      "安全",
+      "开源",
+      "线上"
+    ],
+    "summary": "由 NSF 资助的 SafeIoT 中心主办的线上物联网安全竞赛，参赛者提交可接入其开源 CI/CD 流水线的安全与隐私验证工具，需附论文、代码仓库和路演视频。",
+    "url": "https://safe-iot.com/",
+    "start": "2026-11-11",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/safeiot-hackathon-2026-11-784p",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-10"
+  },
+  {
+    "id": "city-build-with-cmc-api-hackathon-plushie-2026-11-h2eo",
+    "title": "Build with CMC: API Hackathon (Plushie)",
+    "organization": "CoinMarketCap",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "API",
+      "Crypto",
+      "AI",
+      "数据可视化"
+    ],
+    "summary": "CoinMarketCap 主办的线上 API 黑客松，参赛者需基于 CMC 加密市场数据 API 开发交易工具、AI 代理、数据可视化或 RWA 应用，提交可运行的作品参与评奖。",
+    "url": "https://dorahacks.io/hackathon/coinmarketcap-api-202611/",
+    "start": "2026-11-11",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/build-with-cmc-api-hackathon-plushie-2026-11-h2eo",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ethglobal-agentic-markets-2026-12-okit",
+    "title": "ETHGlobal Agentic Markets",
+    "organization": "ETHGlobal",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Web3",
+      "智能体",
+      "DeFi"
+    ],
+    "summary": "ETHGlobal 主办的线上异步黑客松，围绕 AI 智能体与链上市场，开发自主交易 Agent、Agent 支付及市场基础设施，由 Hedera、Uniswap 基金会、ENS 设赞助奖。",
+    "url": "https://ethglobal.com/events/agenticmarkets",
+    "start": "2026-12-03",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ethglobal-agentic-markets-2026-12-okit",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-03"
+  },
+  {
+    "id": "city-mlh-global-hack-week-open-source-week-2026-12-hz06",
+    "title": "MLH Global Hack Week: Open Source Week",
+    "organization": "Major League Hacking (MLH)",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "开源",
+      "全球",
+      "新手友好",
+      "线上"
+    ],
+    "summary": "MLH 主办的全球线上开源主题周，通过直播、挑战和 Discord 社区活动，让参与者学习开源技能并动手实践。",
+    "url": "https://ghw.mlh.com/",
+    "start": "2026-12-04",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/mlh-global-hack-week-open-source-week-2026-12-hz06",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-10"
+  },
+  {
+    "id": "city-ai-openbuild-2026-12-a4kl",
+    "title": "AI OpenBuild",
+    "organization": "主办方待确认",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "学生",
+      "线上"
+    ],
+    "summary": "面向学生的线上 AI 构建黑客松，主题不限，要求做出以 AI 为核心的可运行原型并提交演示与文档，冠军奖金 150 美元。",
+    "url": "https://ai-openbuild.devpost.com/",
+    "start": "2026-12-05",
+    "end": "2026-12-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-openbuild-2026-12-a4kl",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-10"
+  },
+  {
+    "id": "city-ryze-hacks-2026-2026-12-um97",
+    "title": "Ryze Hacks 2026",
+    "organization": "ryze",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "教育",
+      "新手友好",
+      "Productivity"
+    ],
+    "summary": "面向13至22岁学生的免费线上黑客松，围绕AI教育、无障碍学习与学生身心健康主题，在8天内组队做出可运行作品。",
+    "url": "https://ryzehacks.devpost.com/",
+    "start": "2026-12-10",
+    "end": "2026-12-17",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ryze-hacks-2026-2026-12-um97",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-aws-msp-ai-hackathon-2026-11-5doi",
+    "title": "AWS MSP AI Hackathon",
+    "organization": "AWS",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Productivity",
+      "Web"
+    ],
+    "summary": "AWS 主办的线上黑客松，参赛者用 Bedrock、AgentCore 等 AWS AI 服务构建面向托管服务商（MSP）的 AI 解决方案，奖金 6.4 万美元。",
+    "url": "https://aws-agentic-msp.devpost.com/",
+    "start": "2026-11-02",
+    "end": "2026-12-11",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/aws-msp-ai-hackathon-2026-11-5doi",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-11"
+  },
+  {
+    "id": "city-aevum-builder-challenge-1-2026-11-903g",
+    "title": "Aevum Builder Challenge #1",
+    "organization": "QDay",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Web3",
+      "稳定币",
+      "支付",
+      "区块链"
+    ],
+    "summary": "面向全球开发者的免费线上黑客松，参赛者需在 Aevum 测试网上使用 tUSD8 构建稳定币支付应用，提交包含智能合约、界面或脚本、源码和演示的完整作品。",
+    "url": "https://dorahacks.io/hackathon/qday/",
+    "start": "2026-11-04",
+    "end": "2026-12-11",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/aevum-builder-challenge-1-2026-11-903g",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-relate-by-neo4j-hackathon-2026-11-diov",
+    "title": "Relate by Neo4j Hackathon",
+    "organization": "Neo4j",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "数据库",
+      "AI",
+      "Productivity"
+    ],
+    "summary": "Neo4j 主办的线上黑客松，围绕开源嵌入式数据库 Relate 构建 AI 智能体与连接数据相关项目，为期约一个月。",
+    "url": "https://relate.devpost.com/",
+    "start": "2026-11-11",
+    "end": "2026-12-11",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/relate-by-neo4j-hackathon-2026-11-diov",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-agent-arena-competition-evidence-mining-2026-11-si6o",
+    "title": "Agent Arena Competition: Evidence Mining",
+    "organization": "Gensyn",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "AI Agents",
+      "预测市场",
+      "区块链"
+    ],
+    "summary": "参赛者开发 AI Agent，在 Delphi 的链上预测市场上挖掘并提交有来源的证据，帮助提升 AI 预测器的准确度，按所获奖励排名瓜分奖金。",
+    "url": "https://dorahacks.io/hackathon/delphi-agent-competition2/",
+    "start": "2026-11-13",
+    "end": "2026-12-11",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/agent-arena-competition-evidence-mining-2026-11-si6o",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-infer-a-thon-the-agentic-ai-hackathon-2026-12-97fx",
+    "title": "Infer-a-Thon: The Agentic AI Hackathon",
+    "organization": "Geek Room × Superlinked",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Agent",
+      "线上",
+      "全球"
+    ],
+    "summary": "Geek Room 与 Superlinked 联办的全球线上智能体黑客松，设印度商业与工程两条赛道，1–4 人组队构建可运行 AI Agent 作品。",
+    "url": "https://luma.com/f7ef30j2",
+    "start": "2026-12-05",
+    "end": "2026-12-20",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/infer-a-thon-the-agentic-ai-hackathon-2026-12-97fx",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-11"
+  },
+  {
+    "id": "city-wsdm-cup-2027-writing-agents-for-community-notes-2026-12-q4hz",
+    "title": "WSDM Cup 2027: Writing Agents for Community Notes",
+    "organization": "ACM WSDM 2027",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Agent",
+      "NLP",
+      "竞赛"
+    ],
+    "summary": "ACM WSDM 2027 竞赛单元，参赛队用 X 的 AI Note Writer API 运行全自动智能体，为误导性帖子撰写社区笔记，按被评为「有帮助」的笔记数量排名。",
+    "url": "https://noteagents.org/",
+    "start": "2026-12-12",
+    "end": "2027-02-05",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/wsdm-cup-2027-writing-agents-for-community-notes-2026-12-q4hz",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-11"
+  },
+  {
+    "id": "city-2027-wfeo-2026-11-v22b",
+    "title": "2027 WFEO 可持续交通工程黑客松",
+    "organization": "WFEO",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "可持续交通",
+      "工程",
+      "青年",
+      "线上"
+    ],
+    "summary": "WFEO 主办的全球线上黑客松，围绕可持续交通工程设四个挑战，3–5 人组队提交方案视频与书面作品，前三名共享 7000 欧元奖金。",
+    "url": "https://worldengineeringday.net/hackathon/",
+    "start": "2026-11-20",
+    "end": "2026-12-12",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2027-wfeo-2026-11-v22b",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-12"
+  },
+  {
+    "id": "city-ieee-genai-for-good-2026-2026-11-blp1",
+    "title": "IEEE GenAI for Good 城市版挑战赛 2026",
+    "organization": "IEEE 人道主义技术项目与联合国开发计划署（UNDP）",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "生成式AI",
+      "社会公益",
+      "城市",
+      "全球"
+    ],
+    "summary": "IEEE 与 UNDP 联合主办的全球生成式 AI 挑战赛，团队需针对三座欧洲城市真实市政用例提交方案并开发原型，经多阶段评审后进入试点。",
+    "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+    "start": "2026-11-05",
+    "end": "2027-12-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ieee-genai-for-good-2026-2026-11-blp1",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": "city-buildathon-1-0-2026-11-sj00",
+    "title": "Buildathon 1.0",
+    "organization": "Hack4Hack",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "Buildathon",
+      "全球",
+      "学生",
+      "创意开发"
+    ],
+    "summary": "Hack4Hack 平台上的线上构建赛，先免费提交创意 PPT 筛选，入围队伍 12 月 12 日进行 8 小时限时开发，13 日线上路演答辩，总奖金 5 万卢比。",
+    "url": "https://hack4hack.com/hackathons/buildathon-1-0-7ruu",
+    "start": "2026-11-13",
+    "end": "2026-12-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/buildathon-1-0-2026-11-sj00",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-06"
+  },
+  {
+    "id": "city-cardano-devx-hackathon-2026-12-dzj0",
+    "title": "Cardano DevX Hackathon",
+    "organization": "alwaystrue（由 IOG 出资）",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "区块链",
+      "DeFi",
+      "Cardano",
+      "开源"
+    ],
+    "summary": "由 alwaystrue 主办、IOG 出资的四天线上黑客松，参赛者用 cardano-init 和 ContractsLibrary 在 Cardano 上构建 DeFi 应用或协议，总奖金 2 万美元。",
+    "url": "https://alwaystrue.io/hackathon",
+    "start": "2026-12-10",
+    "end": "2026-12-15",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/cardano-devx-hackathon-2026-12-dzj0",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": "city-agent-stack-48-ai-agents-tools-hackathon-2026-12-ev1n",
+    "title": "Agent Stack 48 AI Agents & Tools Hackathon",
+    "organization": "lablab",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "智能体",
+      "MCP",
+      "工具开发"
+    ],
+    "summary": "lablab 主办的全球线上 48 小时黑客松，参赛者需在限时内做出专用 AI 智能体，或为智能体提供能力的 MCP 服务、API、SDK 等工具，并提交演示。",
+    "url": "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon",
+    "start": "2026-12-11",
+    "end": "2026-12-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/agent-stack-48-ai-agents-tools-hackathon-2026-12-ev1n",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": "city-agent-attribution-hackathon-2026-12-yq5t",
+    "title": "Agent Attribution Hackathon",
+    "organization": "Apart Research",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "AI 安全",
+      "研究冲刺",
+      "智能体"
+    ],
+    "summary": "Apart Research 主办的3天线上研究冲刺，围绕AI智能体溯源，参赛者通过收集、模拟或归因方法做出原型并提交研究报告。",
+    "url": "https://apartresearch.com/sprints/agent-attribution-2026",
+    "start": "2026-12-11",
+    "end": "2026-12-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/agent-attribution-hackathon-2026-12-yq5t",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-13"
+  },
+  {
+    "id": "city-2026-qoder-2026-10-l6wc",
+    "title": "2026 Qoder 高校创造力大赛",
+    "organization": "阿里云 Qoder × 阿里云天池",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI Coding",
+      "高校",
+      "Vibe Coding",
+      "Hack4Good"
+    ],
+    "summary": "面向全国在校大学生，用 Qoder 做完一个完整项目并部署到 Qoder Sites 公开访问，设 StudyHack、LifeHack、Hack4Good 三个赛道，1–3 人组队，11 月 30 日 18:00 前发帖提交。",
+    "url": "https://tianchi.aliyun.com/competition/entrance/532536",
+    "start": "2026-10-29",
+    "end": "2026-12-15",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-qoder-2026-10-l6wc",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "city-qnx-global-hackathon-2026-11-byh4",
+    "title": "QNX Global Hackathon",
+    "organization": "QNX",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "硬件",
+      "IoT",
+      "AI",
+      "开放主题"
+    ],
+    "summary": "QNX 主办的线上黑客松，参赛者基于 QNX 8.0 实时操作系统开发机器人、驱动或工具类项目，瓜分 5 万美元奖金。",
+    "url": "https://qnx.devpost.com/",
+    "start": "2026-11-02",
+    "end": "2026-12-15",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/qnx-global-hackathon-2026-11-byh4",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": "city-launchhacks-v-2026-12-ipmh",
+    "title": "LaunchHacks V",
+    "organization": "主办方待确认",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "学生",
+      "高中生",
+      "线上",
+      "创新"
+    ],
+    "summary": "面向高中生的线上黑客松，参赛者在12月11日至15日期间开发CS/STEM项目并提交代码仓库与演示视频，角逐575美元现金奖池。",
+    "url": "https://launchhacks-v.devpost.com/",
+    "start": "2026-12-11",
+    "end": "2026-12-15",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/launchhacks-v-2026-12-ipmh",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-15"
+  },
+  {
+    "id": "city-hackathon-2026-challenge-2026-03-p9lj",
+    "title": "Hackathon 2026 Challenge",
+    "organization": "TechHub Africa LLC",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "硬件",
+      "AI",
+      "IoT",
+      "智慧城市",
+      "可持续发展",
+      "青年"
+    ],
+    "summary": "面向 15–25 岁青年的线上创新挑战，围绕电力效率、交通拥堵缓解与污染治理三大主题开发可落地的技术方案，优秀团队将受邀参加线下路演。",
+    "url": "https://dorahacks.io/hackathon/hackathon2026challenge/",
+    "start": "2026-03-01",
+    "end": "2026-12-18",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackathon-2026-challenge-2026-03-p9lj",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ai-agents-for-founders-challenge-hetic-2026-2026-11-cp8t",
+    "title": "AI Agents for Founders Challenge — HETIC 2026",
+    "organization": "HETIC（巴黎）",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "AI Agent",
+      "高校",
+      "开源"
+    ],
+    "summary": "巴黎HETIC面向全球高校学生发起的线上挑战赛，要求用免费或开源模型构建带人工检查点的AI智能体，为创业者节省可衡量的时间。",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "start": "2026-11-16",
+    "end": "2026-12-18",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-agents-for-founders-challenge-hetic-2026-2026-11-cp8t",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-18"
+  },
+  {
+    "id": "city-gnome-tavern-hackathon-gno-land-2026-11-stlx",
+    "title": "Gnome Tavern Hackathon | Gno.land",
+    "organization": "Gnoland",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "区块链",
+      "智能合约",
+      "Go",
+      "AI",
+      "开源"
+    ],
+    "summary": "Gno.land 官方在 DoraHacks 上举办的线上黑客松，鼓励开发者用 Gno 语言在测试网部署 dApp、realm 或工具，并设有持续构建奖励。",
+    "url": "https://dorahacks.io/hackathon/gnome-tavern/",
+    "start": "2026-11-23",
+    "end": "2026-12-18",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/gnome-tavern-hackathon-gno-land-2026-11-stlx",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-cortensor-hackathon-5-2026-10-mg1h",
+    "title": "Cortensor Hackathon #5",
+    "organization": "Cortensor",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI Agent",
+      "Python SDK",
+      "去中心化 AI"
+    ],
+    "summary": "Cortensor 第 5 期线上黑客松，使用 OpenMinion Python SDK 构建可运行的小型智能体并反馈体验。",
+    "url": "https://dorahacks.io/hackathon/2418/",
+    "start": "2026-10-16",
+    "end": "2026-12-19",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/cortensor-hackathon-5-2026-10-mg1h",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-codethecure-winter-hackathon-advancing-the-futur-2026-12-op2z",
+    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+    "organization": "CodeTheCure",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "教育",
+      "Health",
+      "新手友好"
+    ],
+    "summary": "面向高中生的国际线上黑客松，围绕冬季与肿瘤主题开发改善癌症患者生活的创新方案，设冬季挑战与开放创新两个赛道。",
+    "url": "https://codethecure-winter-hackathon.devpost.com/",
+    "start": "2026-12-19",
+    "end": "2027-01-06",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/codethecure-winter-hackathon-advancing-the-futur-2026-12-op2z",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-cosmo-hacks-2026-2026-12-zo41",
+    "title": "Cosmo Hacks 2026",
+    "organization": "Cosmo Hacks",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "开放主题",
+      "教育",
+      "新手友好"
+    ],
+    "summary": "面向学生与新手的大型线上开放主题黑客松，奖品总值约 14.7 万美元。",
+    "url": "https://cosmohacks.devpost.com/",
+    "start": "2026-12-19",
+    "end": "2027-01-18",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/cosmo-hacks-2026-2026-12-zo41",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hackstead-winterfest-2026-12-ueqr",
+    "title": "Hackstead: Winterfest",
+    "organization": "Hackstead",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "AI"
+    ],
+    "summary": "面向13至18岁学生的线上黑客松，14天内组队开发网站或应用，主题开赛时公布，设2830美元现金奖。",
+    "url": "https://hackstead.devpost.com/",
+    "start": "2026-12-06",
+    "end": "2026-12-20",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackstead-winterfest-2026-12-ueqr",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-forgehacks-december-2026-2026-12-kga0",
+    "title": "ForgeHacks December 2026",
+    "organization": "ForgeHacks",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "北京",
+      "杭州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "AI",
+      "社会公益"
+    ],
+    "summary": "面向全球学生的免费线上AI黑客松，为期一周，组队用AI解决真实问题，由行业评委反馈并评选各赛道奖项。",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "start": "2026-12-20",
+    "end": "2026-12-27",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/forgehacks-december-2026-2026-12-kga0",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-arbiter-hacks-v1-2026-10-ttxk",
+    "title": "Arbiter Hacks V1",
+    "organization": "Arbiter",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "开放主题",
+      "新手友好"
+    ],
+    "summary": "Arbiter 主办的长周期线上黑客松，开放主题，对新手友好。",
+    "url": "https://arbiter-hacks-v1.devpost.com/",
+    "start": "2026-10-20",
+    "end": "2026-12-21",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/arbiter-hacks-v1-2026-10-ttxk",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-codegeist-2026-build-with-context-ship-with-conf-2026-10-4q45",
+    "title": "Codegeist 2026: Build with context. Ship with confidence.",
+    "organization": "Atlassian",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "企业应用",
+      "Atlassian"
+    ],
+    "summary": "Atlassian 年度开发者黑客松，在 Jira、Confluence 等平台上构建 AI 驱动的应用。",
+    "url": "https://codegeist2026.devpost.com/",
+    "start": "2026-10-27",
+    "end": "2026-12-22",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/codegeist-2026-build-with-context-ship-with-conf-2026-10-4q45",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-terminal-3-build-scale-agent-micro-grant-2026-11-tiep",
+    "title": "Terminal 3 Build+Scale Agent Micro Grant",
+    "organization": "Terminal 3",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Agent",
+      "隐私安全",
+      "开发者工具"
+    ],
+    "summary": "Terminal 3 在 DoraHacks 上发起的线上 AI Agent 构建资助活动，鼓励开发者基于其开发者平台做出可真实落地的 Agent 产品，按用户采用度和线上曝光度评选，前两名分享 1800 美元微额资助。",
+    "url": "https://dorahacks.io/hackathon/t3-build-scale-grant/",
+    "start": "2026-11-10",
+    "end": "2026-12-24",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/terminal-3-build-scale-agent-micro-grant-2026-11-tiep",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-genhacks-2026-11-shkp",
+    "title": "GenHacks",
+    "organization": "Shail & Sharaf",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "硬件",
+      "新手友好",
+      "IoT",
+      "AI"
+    ],
+    "summary": "面向13岁以上学生的线上黑客松，参赛者可在11月1日至12月26日期间独立或组队开发软件或硬件项目，设医疗环保、机器人IoT、AI安全等赛道。",
+    "url": "https://genhacks-open.devpost.com/",
+    "start": "2026-11-01",
+    "end": "2026-12-26",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/genhacks-2026-11-shkp",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hackout-2027-2027-01-4o7o",
+    "title": "HackOut! 2027",
+    "organization": "BranchOut!",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "量子计算",
+      "社会公益",
+      "新手友好"
+    ],
+    "summary": "BranchOut! 主办的线上黑客松，涵盖量子计算与社会公益方向，持续一个月。",
+    "url": "https://hackout-branchout.devpost.com/",
+    "start": "2027-01-01",
+    "end": "2027-02-01",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackout-2027-2027-01-4o7o",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-machine-age-2027-01-31o8",
+    "title": "MACHINE AGE",
+    "organization": "Paramam",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI"
+    ],
+    "summary": "Paramam 主办的90天全球AI构建赛，参赛者用三个月打造可演示的AI产品或智能体，评选三名获胜者，奖金1万美元。",
+    "url": "https://machineage.devpost.com/",
+    "start": "2027-01-01",
+    "end": "2027-03-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/machine-age-2027-01-31o8",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-checkpoint-1-games-for-good-2027-01-3emh",
+    "title": "checkpoint 1 — games for good",
+    "organization": "Checkpoint",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "游戏",
+      "AI",
+      "社会公益"
+    ],
+    "summary": "面向13–18岁青少年的免费48小时线上AI原生黑客松，主题为“有益世界的游戏”，可用任意引擎与AI工具创作。",
+    "url": "https://checkpoint-1.devpost.com/",
+    "start": "2027-01-08",
+    "end": "2027-01-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/checkpoint-1-games-for-good-2027-01-3emh",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-united-hacks-v8-2027-01-7pzs",
+    "title": "United Hacks V8",
+    "organization": "Hack United",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "设计",
+      "教育"
+    ],
+    "summary": "Hack United 第 8 届线上黑客松，面向学生开发者，开放主题。",
+    "url": "https://unitedhacksv8.devpost.com/",
+    "start": "2027-01-08",
+    "end": "2027-01-10",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/united-hacks-v8-2027-01-7pzs",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-open-agentic-web-challenge-2026-11-vbix",
+    "title": "Open Agentic Web Challenge",
+    "organization": "Cognizant",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Web",
+      "社会公益"
+    ],
+    "summary": "Cognizant 主办的线上开源黑客松，邀请开发者构建可在浏览器运行的智能体网页与互操作组件，奖金 1 万美元。",
+    "url": "https://cognizant-agenticweb.devpost.com/",
+    "start": "2026-11-11",
+    "end": "2027-01-11",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/open-agentic-web-challenge-2026-11-vbix",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-cloud9-x-jetbrains-sky-s-the-limit-hackathon-202-2026-11-uvc3",
+    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+    "organization": "Cloud9",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "数据库",
+      "游戏",
+      "AI"
+    ],
+    "summary": "Cloud9 与 JetBrains 举办的线上黑客松，参赛者用 JetBrains 工具为电竞教练或粉丝开发工具与小游戏，奖金 2.5 万美元。",
+    "url": "https://cloud9.devpost.com/",
+    "start": "2026-11-17",
+    "end": "2027-01-12",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/cloud9-x-jetbrains-sky-s-the-limit-hackathon-202-2026-11-uvc3",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-code-for-humanity-2026-07-wtmj",
+    "title": "Code for Humanity",
+    "organization": "nill",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "教育",
+      "AI",
+      "Web"
+    ],
+    "summary": "面向全球学生的线上黑客松，鼓励参赛者用技术为弱势群体打造改善生活的产品与解决方案。",
+    "url": "https://code-for-humanity.devpost.com/",
+    "start": "2026-07-16",
+    "end": "2027-01-15",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/code-for-humanity-2026-07-wtmj",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-twilio-voice-ai-hackathon-2026-12-24y1",
+    "title": "Twilio Voice AI Hackathon",
+    "organization": "Twilio",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Communication",
+      "Voice skills"
+    ],
+    "summary": "Twilio 主办的线上语音 AI 黑客松，参赛者用 Conversation Relay 等工具构建可接听真实电话、自然对话的语音智能体，奖金 3 万美元。",
+    "url": "https://twilio.devpost.com/",
+    "start": "2026-12-01",
+    "end": "2027-01-25",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/twilio-voice-ai-hackathon-2026-12-24y1",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-launchly-project-sprint-2027-01-53q0",
+    "title": "Launchly Project Sprint",
+    "organization": "Launchly",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "开放主题",
+      "社会公益"
+    ],
+    "summary": "面向13岁以上学生的线上黑客松，围绕社会影响与社区创新主题，在四周内组队构建项目，无需编程经验。",
+    "url": "https://launchlyapp.devpost.com/",
+    "start": "2027-01-27",
+    "end": "2027-02-24",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/launchly-project-sprint-2027-01-53q0",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-build-with-ai-pico-space-program-2026-11-b1xk",
+    "title": "Build with AI - PICO Space Program",
+    "organization": "XR Bootcamp",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AR/VR",
+      "AI",
+      "Web"
+    ],
+    "summary": "面向 Android 与 Unity 开发者的线上空间计算黑客松，用 AI 智能体和 PICO CLI 构建应用，无需头显，奖金 5 万美元。",
+    "url": "https://pico-space-program.devpost.com/",
+    "start": "2026-11-18",
+    "end": "2027-02-01",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/build-with-ai-pico-space-program-2026-11-b1xk",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hacktitan-2027-02-oft0",
+    "title": "HackTitan",
+    "organization": "IWU",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "数据库",
+      "DevOps"
+    ],
+    "summary": "IWU 主办的线上黑客松，面向全球学生开放，参赛者限时开发作品并接受评审，奖金共 1 万美元。",
+    "url": "https://hacktitan.devpost.com/",
+    "start": "2027-02-02",
+    "end": "2027-02-04",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hacktitan-2027-02-oft0",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-burhacks-ai-for-the-little-things-2027-02-vkl8",
+    "title": "BurHacks - AI For The Little Things",
+    "organization": "BurHacks",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AR/VR",
+      "AI",
+      "开放主题"
+    ],
+    "summary": "面向学生的线上黑客松，鼓励用AI或软件解决日常小问题，做出可运行原型，设多个赛道与2000美元奖金。",
+    "url": "https://burhacks.devpost.com/",
+    "start": "2027-02-05",
+    "end": "2027-02-12",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/burhacks-ai-for-the-little-things-2027-02-vkl8",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ai-for-human-impact-a-global-basis-hackathon-2027-02-zh3l",
+    "title": "AI for Human Impact: A Global BASIS Hackathon",
+    "organization": "BASIS Independent Silicon Valley",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "AI",
+      "社会公益"
+    ],
+    "summary": "面向全球9-12年级高中生的线上AI黑客松，要求2-4人组队，用一周时间围绕健康、教育、无障碍与可持续等真实需求构建AI工具。",
+    "url": "https://basisglobalhackathon.devpost.com/",
+    "start": "2027-02-06",
+    "end": "2027-02-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-for-human-impact-a-global-basis-hackathon-2027-02-zh3l",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-free-ai-hackathon-decoding-ai-hackstack-2027-2027-02-8g9v",
+    "title": "Free AI Hackathon - Decoding AI - HackStack 2027",
+    "organization": "Decoding Studio",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "免费",
+      "新手友好"
+    ],
+    "summary": "由香港 Decoding Studio 发起的免费线上 AI 黑客松，包含趣味挑战与分享，新手与老手均可参加（Luma 标注地区为香港，活动介绍称线上进行）。",
+    "url": "https://luma.com/qw6gaarz",
+    "start": "2027-02-18",
+    "end": "2027-02-18",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/free-ai-hackathon-decoding-ai-hackstack-2027-2027-02-8g9v",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-build-beyond-hackathon-2027-03-blug",
+    "title": "Build Beyond Hackathon",
+    "organization": "OSC",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "开放主题",
+      "Productivity"
+    ],
+    "summary": "面向全球学生的线上黑客松，鼓励用AI、开源、Web或移动技术把真实问题做成有价值的产品，奖金5000美元。",
+    "url": "https://build-beyond.devpost.com/",
+    "start": "2027-03-01",
+    "end": "2027-03-15",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/build-beyond-hackathon-2027-03-blug",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-moonbit-2026-2027-2026-08-to5m",
+    "title": "MoonBit 开源黑客松 2026—2027",
+    "organization": "MoonBit 编程语言团队",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "深圳",
+      "上海",
+      "新加坡",
+      "北京",
+      "杭州",
+      "广州",
+      "南京"
+    ],
+    "format": "线上",
+    "tags": [
+      "开源",
+      "编程语言",
+      "MoonBit",
+      "线上"
+    ],
+    "summary": "MoonBit 编程语言团队主办的全年滚动线上开源黑客松，参赛者每月开发库、工具或应用并按月验收，按季度和年度评奖，最多 3 人一队。",
+    "url": "https://moonbitlang.github.io/Hackathon2026/",
+    "start": "2026-08-01",
+    "end": "2027-07-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/moonbit-2026-2027-2026-08-to5m",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-31"
+  },
+  {
+    "id": "city-2026-negentropy-2026-12-x1lk",
+    "title": "2026 硬件黑客松（极客营）· Negentropy 熵减",
+    "organization": "深圳科创学院",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线下",
+    "tags": [
+      "硬件",
+      "具身智能",
+      "嵌入式",
+      "创业"
+    ],
+    "summary": "以「熵减」为主题的五天线下硬件黑客松，把元器件、芯片和代码做成能感知与执行的实体；费用全免并报销往返交通、提供住宿与样机补贴，赛道奖品后续在公众号公布。",
+    "url": "https://www.innoxsz.com/",
+    "start": "2026-12-02",
+    "end": "2026-12-06",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-negentropy-2026-12-x1lk",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-15"
+  },
+  {
+    "id": "city-ai-2026-10-63s1",
+    "title": "桃花岛 AI 黑客松训练赛",
+    "organization": "宝安区科技创新服务中心、桃花源科技产业运营有限公司、胜算智能科技（深圳）有限公司",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "入门",
+      "一日黑客松"
+    ],
+    "summary": "在宝安桃花源科技创新生态园举办的一日 AI 黑客松训练赛（10:00–20:00），适合想练手的新人。",
+    "url": "https://lianpu.com/event/taohuadao-ai-hackathon-training-competition",
+    "start": "2026-10-31",
+    "end": "2026-10-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-2026-10-63s1",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-48h-2026-12-uu6m",
+    "title": "48H 和真实世界碰一碰 ｜ 首届地瓜机器人黑客松",
+    "organization": "地瓜机器人",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "机器人",
+      "硬件",
+      "AI"
+    ],
+    "summary": "地瓜机器人主办的首届48小时线下黑客松，在上海张江举行，参赛者在两天多时间内围绕机器人主题动手开发作品。",
+    "url": "https://lianpu.com/event/di-gua-robotics-hackathon",
+    "start": "2026-12-05",
+    "end": "2026-12-07",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/48h-2026-12-uu6m",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "city-sh-hacks-2026-2026-12-ujch",
+    "title": "SH Hacks 2026 | 上海",
+    "organization": "LinkScape",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "黑客松",
+      "线下",
+      "上海"
+    ],
+    "summary": "LinkScape 在上海虹口区举办的为期三天线下黑客松，参赛者现场组队开发作品并进行展示。",
+    "url": "https://lianpu.com/event/sh-hacks-2026-shang-hai",
+    "start": "2026-12-11",
+    "end": "2026-12-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/sh-hacks-2026-2026-12-ujch",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-v2fun-2026-3d-ai-2026-12-b4rb",
+    "title": "V2Fun 2026 3D AI 黑客松",
+    "organization": "V2Fun",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "3D",
+      "黑客松"
+    ],
+    "summary": "由 V2Fun 与 After Loop 在上海举办的线下黑客松，围绕 3D 与 AI 主题展开，具体场地在报名后公布。",
+    "url": "https://lianpu.com/event/v2fun-2026-3d-ai-hei-ke-song",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/v2fun-2026-3d-ai-2026-12-b4rb",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-2026-ai-for-good-2026-12-ogzi",
+    "title": "2026 AI For Good 公益黑客松·秋季赛",
+    "organization": "NPI 恩派公益",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI for Good",
+      "公益",
+      "AI Agent",
+      "RAG",
+      "多模态"
+    ],
+    "summary": "用 Agent、RAG、多模态等技术解决养老照护、残障融合、社区环保、儿童青少年等真实社会问题，可带问题或初步产品报名；决赛在上海闵行富力环球中心。",
+    "url": "https://fund.npi.org.cn/community/kols/applys/10/0?program=33",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-ai-for-good-2026-12-ogzi",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-15"
+  },
+  {
+    "id": "city-2026-ai-2026-09-cfkm",
+    "title": "「松江创世纪」2026首届AI游戏创作创业大赛",
+    "organization": "主办方待确认",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "游戏",
+      "创作",
+      "创业"
+    ],
+    "summary": "上海松江的AI游戏创作赛，在爱玩AI平台提交可试玩或可下载的AI游戏，分自由创作与松江印象两赛道，决赛线下路演。",
+    "url": "https://aiplaylab.cn/topics/songjiang-ai-genesis-2026",
+    "start": "2026-09-14",
+    "end": "2027-01-09",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-ai-2026-09-cfkm",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-06"
+  },
+  {
+    "id": "city-ship-it-sunday-016-2026-12-x17z",
+    "title": "「相遇」主题周日黑客松 ｜Ship it Sunday #016",
+    "organization": "AI Hacker House",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "黑客松",
+      "线下"
+    ],
+    "summary": "由 AI Hacker House 主办的「相遇」主题周日黑客松，在上海漕河泾开发区公园线下举行，为期一天，参与者现场组队动手做作品。",
+    "url": "https://lianpu.com/event/ship-it-sunday-016-meeting-theme",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ship-it-sunday-016-2026-12-x17z",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-11-21-shanghai-impact-hackathon-2026-11-c8dd",
+    "title": "11.21 Shanghai Impact Hackathon",
+    "organization": "The Arch 2026",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "创业",
+      "中国市场"
+    ],
+    "summary": "上海一日线下黑客松，汇聚本土与海外 Builder，围绕中国商业生态中的实际难题快速组队开发。",
+    "url": "https://luma.com/nx0iceok",
+    "start": "2026-11-21",
+    "end": "2026-11-21",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/11-21-shanghai-impact-hackathon-2026-11-c8dd",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hackathon-2026-09-7v71",
+    "title": "首届蚂蚁灵波具身大模型挑战赛",
+    "organization": "蚂蚁灵波科技、魔搭社区、阿里云天池",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "硬件",
+      "具身智能",
+      "机器人",
+      "VLA",
+      "算法赛"
+    ],
+    "summary": "基于开源 LingBot-VLA 2.0 的具身智能挑战，线上初赛已截止，入围队伍 11 月 13–15 日在上海参加线下真机黑客马拉松决赛；偏算法赛与黑客松的混合形态。",
+    "url": "https://tianchi.aliyun.com/competition/entrance/532514/",
+    "start": "2026-09-11",
+    "end": "2026-11-16",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackathon-2026-09-7v71",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-26"
+  },
+  {
+    "id": "city-clawhunt-72-2026-10-z9ju",
+    "title": "ClawHunt 72 小时黑客松 · 上海站",
+    "organization": "ClawHunt（爪寻）",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI Agent",
+      "孵化",
+      "创业"
+    ],
+    "summary": "在徐汇 36 SPACE 举办的 72 小时 AI 黑客松，可单人报名后现场组 3–5 人队，奖励以算力、Token 和孵化资源为主。",
+    "url": "https://www.me.news/events/713",
+    "start": "2026-10-30",
+    "end": "2026-11-01",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/clawhunt-72-2026-10-z9ju",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-30"
+  },
+  {
+    "id": "city-24h-vibe-coding-3d-2026-10-3gsh",
+    "title": "24h Vibe Coding 3D 游戏世界黑客松",
+    "organization": "Mopan AI 游戏、VibeFriends、模速空间",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "上海",
+    "cities": [
+      "上海"
+    ],
+    "format": "线下",
+    "tags": [
+      "Vibe Coding",
+      "游戏开发",
+      "3D"
+    ],
+    "summary": "在上海模速第三空间进行的 24 小时 Vibe Coding 黑客松，用 AI 编程工具搭建 3D 游戏世界。",
+    "url": "https://lianpu.com/event/24h-vibe-coding-3d-you-xi-shi-jie-hei-ke-song",
+    "start": "2026-10-30",
+    "end": "2026-10-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/24h-vibe-coding-3d-2026-10-3gsh",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-30"
+  },
+  {
+    "id": "city-google-cloud-ai-builder-cup-2026-09-uh8t",
+    "title": "Google Cloud AI Builder Cup 亚太云开发黑客松",
+    "organization": "Google Cloud",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "云计算",
+      "行业应用",
+      "创业"
+    ],
+    "summary": "Google Cloud 面向亚太职场开发者与初创团队的行业 AI 黑客松，围绕零售、制造、金融等六大行业赛道用 Google Cloud AI 构建方案，50 强赴新加坡参加总决赛。",
+    "url": "https://hack2skill.com/login?redirect=%2Fevent%2Faibuildercup2026%2Fregistration%3Futm_source%3Dgoogle%26utm_medium%3Dfmt-CN",
+    "start": "2026-09-07",
+    "end": "2026-12-04",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/google-cloud-ai-builder-cup-2026-09-uh8t",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-18"
+  },
+  {
+    "id": "city-justbuildlah-with-gemini-4-for-everyone-2026-12-amw3",
+    "title": "JustBuildLah with Gemini 4 for Everyone",
+    "organization": "Google DeepMind × Google DevSpace",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "Gemini",
+      "新手友好"
+    ],
+    "summary": "Google DeepMind 与 Google DevSpace 在新加坡 Google 办公室举办的一日 Gemini 4 黑客松，分技术开发者与零代码提示词两条赛道，现场开发并评审。",
+    "url": "https://luma.com/6k3jow8e",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/justbuildlah-with-gemini-4-for-everyone-2026-12-amw3",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": "city-daytona-hacksprint-singapore-end-of-year-hack-2026-12-92ni",
+    "title": "Daytona HackSprint Singapore - End of Year Hack",
+    "organization": "AI Builders × Daytona × NUS Product Club",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI Agent",
+      "基础设施",
+      "NUS"
+    ],
+    "summary": "在新加坡国立大学举办的年终 AI Agent 冲刺黑客松，用 Daytona 开源运行时构建能抓取数据、自动化工作流的生产级智能体。",
+    "url": "https://luma.com/daytonasgdec",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/daytona-hacksprint-singapore-end-of-year-hack-2026-12-92ni",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-singapore-embodied-ai-challenge-for-manufacturin-2026-10-80md",
+    "title": "Singapore Embodied AI Challenge for Manufacturing (RoboSG! 2027)",
+    "organization": "南洋理工大学 PINE Lab、A*STAR、新加坡国家机器人计划",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "硬件",
+      "具身智能",
+      "机器人",
+      "制造业",
+      "AI"
+    ],
+    "summary": "新加坡具身AI挑战赛，参赛队伍开发机器人装配系统，先线上仿真开发，入围者赴新加坡线下总决赛实测。",
+    "url": "https://nrp.gov.sg/SGEAIchallenge/",
+    "start": "2026-10-01",
+    "end": "2027-03-20",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/singapore-embodied-ai-challenge-for-manufacturin-2026-10-80md",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": "city-yai-ai-26-27-2026-10-2nox",
+    "title": "YAI 新加坡青年 AI 黑客松 26/27 赛季",
+    "organization": "YCESS",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "青年",
+      "学生",
+      "教育"
+    ],
+    "summary": "新加坡注册社团 YCESS 主办的青年 AI 黑客松，面向全球 7–24 岁学生分三组评审，线上提交作品后于新加坡 Demo Weekend 现场路演。",
+    "url": "https://yai.sg/",
+    "start": "2026-10-19",
+    "end": "2027-01-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/yai-ai-26-27-2026-10-2nox",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": "city-ntu-beyond-binary-techathon-2027-2027-02-56ei",
+    "title": "NTU Beyond Binary Techathon 2027",
+    "organization": "NTU Women In Tech",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "女性科技",
+      "新手友好"
+    ],
+    "summary": "南洋理工大学 NTU Women In Tech 主办的线下技术马拉松，主题涵盖 AI 等方向，对新手友好。",
+    "url": "https://ntu-beyond-binary-2027.devpost.com/",
+    "start": "2027-02-09",
+    "end": "2027-02-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ntu-beyond-binary-techathon-2027-2027-02-56ei",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-the-65k-web-game-contest-base44-x-nitro-2026-11-rxzp",
+    "title": "The $65K Web Game Contest (Base44 x Nitro)",
+    "organization": "Base44、Nitro by Overwolf",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "游戏开发",
+      "AI",
+      "Web",
+      "线上"
+    ],
+    "summary": "Base44 与 Nitro by Overwolf 联合主办的线上网页游戏创作赛，用自然语言在 Base44 上生成可玩的免费浏览器游戏，评审奖与社区投票奖共 6.5 万美元。",
+    "url": "https://nitropay.com/base44webgame",
+    "start": "2026-11-05",
+    "end": "2026-12-03",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/the-65k-web-game-contest-base44-x-nitro-2026-11-rxzp",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-03"
+  },
+  {
+    "id": "city-mozilla-otari-hackathon-developers-wilding-jam-s-2026-11-059b",
+    "title": "Mozilla Otari Hackathon - Developers Wilding Jam Sesh #1!",
+    "organization": "Mozilla",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "开源",
+      "本地模型",
+      "LLM"
+    ],
+    "summary": "Mozilla AI 举办的为期一周线上迷你黑客松，参赛者使用 Otari 网关和本地 Ollama 模型，通过编辑 team.yml 配置模型、批大小与提示词，让自家团队在脏 CSV 清洗任务上击败官方基准团队。",
+    "url": "https://dorahacks.io/hackathon/mozilla-jam-sesh-1/",
+    "start": "2026-11-25",
+    "end": "2026-12-03",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/mozilla-otari-hackathon-developers-wilding-jam-s-2026-11-059b",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-microsoft-agent-a-thon-2026-2026-12-7h1w",
+    "title": "Microsoft Agent-a-Thon 2026",
+    "organization": "微软（Microsoft）",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "Agent",
+      "微软",
+      "线上",
+      "新手友好"
+    ],
+    "summary": "微软官方举办的全球线上 AI 智能体黑客松，按经验分三档，当天直播中完成搭建挑战，评审看创新与实用性。",
+    "url": "https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/microsoft-agent-a-thon-2026-2026-12-7h1w",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-03"
+  },
+  {
+    "id": "city-launchpad-hacks-2026-10-9meg",
+    "title": "LaunchPad Hacks",
+    "organization": "Hack4TodayOrg",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "新手友好",
+      "开放主题"
+    ],
+    "summary": "面向全球学生的线上黑客松，鼓励初学者组队或独立做出网站、App、游戏、AI 工具或硬件原型，评审看重可运行的原型与学习过程。",
+    "url": "https://launchpad-hacks.devpost.com/",
+    "start": "2026-10-16",
+    "end": "2026-12-04",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/launchpad-hacks-2026-10-9meg",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-kiroween-2026-2026-10-7rng",
+    "title": "Kiroween 2026",
+    "organization": "Kiro",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "AI 编程",
+      "新手友好"
+    ],
+    "summary": "Kiro（AWS AI IDE）万圣节主题线上黑客松，使用 Kiro 开发开放主题项目，总奖金 10 万美元。",
+    "url": "https://kiroween.devpost.com/",
+    "start": "2026-10-30",
+    "end": "2026-12-04",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/kiroween-2026-2026-10-7rng",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ai-for-medicine-a-global-student-hackathon-on-th-2026-11-jknu",
+    "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+    "organization": "Open Health AI Collective",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "AI",
+      "医疗健康",
+      "学生",
+      "线上"
+    ],
+    "summary": "Open Health AI Collective 主办的全球学生线上黑客松，用 AI 解决诊断、分诊、监测等医疗照护问题，硬性要求提交可复现的评估，仅发证书无现金奖。",
+    "url": "https://ai-for-medicine.devpost.com/",
+    "start": "2026-11-04",
+    "end": "2026-12-04",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-for-medicine-a-global-student-hackathon-on-th-2026-11-jknu",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-viverse-2026-2026-11-kiu1",
+    "title": "VIVERSE 沉浸式世界黑客松 2026",
+    "organization": "HTC VIVERSE",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "XR",
+      "3D",
+      "游戏",
+      "高校"
+    ],
+    "summary": "HTC VIVERSE 主办的线上沉浸式世界黑客松，面向全球在校大学生，用无代码工具或引擎构建 3D 世界、游戏与社交体验参赛。",
+    "url": "https://www.viverse.com/events/hackathon",
+    "start": "2026-11-09",
+    "end": "2026-12-04",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/viverse-2026-2026-11-kiu1",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-qie-hackathon-3-0-mainnet-edition-2026-08-pwgl",
+    "title": "QIE Hackathon 3.0 · Mainnet Edition",
+    "organization": "QIE 区块链",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "区块链",
+      "Web3",
+      "产品增长",
+      "全球"
+    ],
+    "summary": "QIE 区块链主办的线上黑客松，要求在主网部署真实产品并验证用户增长，设 DeFi、AI 智能体等五大赛道，总奖金 1.7 万美元。",
+    "url": "https://hackathon.qie.digital/",
+    "start": "2026-08-01",
+    "end": "2026-12-05",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/qie-hackathon-3-0-mainnet-edition-2026-08-pwgl",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-30"
+  },
+  {
+    "id": "city-reactive-omni-buildathon-2026-11-x380",
+    "title": "Reactive Omni Buildathon",
+    "organization": "Reactive Network",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "Web3",
+      "DeFi",
+      "AI",
+      "跨链",
+      "开源"
+    ],
+    "summary": "Reactive Network 主办的线上构建活动，围绕其基于 CometBFT 的新版 Omni 网络展开，设有时效性 DeFi、个人自动化、Reactive 与 AI 结合三条赛道，要求提交开源代码、部署合约与演示视频。",
+    "url": "https://dorahacks.io/hackathon/reactive-omni-buildathon/",
+    "start": "2026-11-04",
+    "end": "2026-12-05",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/reactive-omni-buildathon-2026-11-x380",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hack-the-audience-extriver-hackathon-2026-11-a9yq",
+    "title": "Hack the Audience | Extriver Hackathon",
+    "organization": "Extriver Partners",
+    "category": "黑客松",
+    "region": "全球",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "创作者经济",
+      "产品设计",
+      "软件开发",
+      "全球"
+    ],
+    "summary": "Extriver 主办的线上黑客松，参赛者选一位创作者、研究其受众，做出受众真正会用并愿意付费的软件产品，按商业潜力评审。",
+    "url": "https://extriver.com/event1/",
+    "start": "2026-11-05",
+    "end": "2026-12-05",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hack-the-audience-extriver-hackathon-2026-11-a9yq",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": "city-2026-2026-11-859s",
+    "title": "2026 开源游戏开发大赛",
+    "organization": "原子游创",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "线上",
+    "cities": [
+      "新加坡",
+      "广州"
+    ],
+    "format": "线上",
+    "tags": [
+      "游戏开发",
+      "开源",
+      "线上"
+    ],
+    "summary": "由原子游创与百度主办的开源游戏开发大赛，参赛者线上组队，在约两周时间内完成开源游戏作品开发并提交评审。",
+    "url": "https://lianpu.com/event/2026-open-source-game-development-contest",
+    "start": "2026-11-21",
+    "end": "2026-12-06",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-2026-11-859s",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-27"
+  },
+  {
+    "id": "city-govtech-digital4good-online-safety-hackathon-2026-11-pn93",
+    "title": "GovTech Digital4Good Online Safety Hackathon",
+    "organization": "GovTech Singapore (Digital4Good)",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线下",
+    "tags": [
+      "网络安全",
+      "反诈",
+      "深度伪造",
+      "AI for Good",
+      "学生"
+    ],
+    "summary": "新加坡政府科技局主办的网络安全主题线下黑客松，方向包括反诈、深度伪造识别、网络霸凌治理等，欢迎首次参赛者。",
+    "url": "https://luma.com/rrtmeqr5",
+    "start": "2026-11-06",
+    "end": "2026-11-06",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/govtech-digital4good-online-safety-hackathon-2026-11-pn93",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-daytona-hacksprint-singapore-switch-edition-2026-10-jicm",
+    "title": "Daytona HackSprint Singapore - SWITCH Edition",
+    "organization": "AI Builders × Daytona",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI Agent",
+      "基础设施",
+      "开源"
+    ],
+    "summary": "SWITCH 大会周期间的半日 AI Agent 黑客松，基于 Daytona 沙箱构建生产级 AI 应用；页面显示因场地容量报名已关闭。",
+    "url": "https://luma.com/daytonasg1031",
+    "start": "2026-10-31",
+    "end": "2026-10-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/daytona-hacksprint-singapore-switch-edition-2026-10-jicm",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ai-for-the-built-environment-urbanism-hackathon-2026-10-akfg",
+    "title": "AI for the Built Environment & Urbanism Hackathon",
+    "organization": "NUS City Syntax Lab",
+    "category": "黑客松",
+    "region": "海外",
+    "city": "新加坡",
+    "cities": [
+      "新加坡"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "城市",
+      "建筑",
+      "NUS"
+    ],
+    "summary": "新加坡国立大学主办的半日 AI 黑客松，在 Lorong AI 围绕建成环境与城市议题，用 AI 工具快速做出原型。",
+    "url": "https://luma.com/ed25irgb",
+    "start": "2026-10-31",
+    "end": "2026-10-31",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-for-the-built-environment-urbanism-hackathon-2026-10-akfg",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-hackathon-2026-12-rpfb",
+    "title": "第二届石油和化工行业人工智能创新大赛",
+    "organization": "化工人才交流劳动就业服务中心、华为技术有限公司",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "北京",
+    "cities": [
+      "北京"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "智能体",
+      "化工",
+      "算子开发"
+    ],
+    "summary": "华为与化工人才中心主办的石化化工AI创新赛，设算子与智能体双赛道，面向全国开发者征集作品，决赛在北京线下答辩。",
+    "url": "https://workshop-ui-platform-outside.eop.hollicube.com/competition/",
+    "start": "2026-11-23",
+    "end": "2026-12-12",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackathon-2026-12-rpfb",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-08"
+  },
+  {
+    "id": "city-hackathon-2026-12-nk60",
+    "title": "文脉新生 · 锦衣黑客松 第一届",
+    "organization": "锦衣 STUDIO",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "北京",
+    "cities": [
+      "北京"
+    ],
+    "format": "线下",
+    "tags": [
+      "文化创意",
+      "黑客松",
+      "线下"
+    ],
+    "summary": "锦衣 STUDIO 在北京主办的线下黑客松，围绕传统文化主题展开创作，活动持续三天，具体地点在报名后公布。",
+    "url": "https://lianpu.com/event/wen-mai-xin-sheng-jin-yi-hei-ke-song-di-yi-jie",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/hackathon-2026-12-nk60",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-48-2026-ai-for-science-opc-2026-11-h70n",
+    "title": "怀柔科学城48小时黑客松（2026 AI for Science·OPC 创新挑战赛）",
+    "organization": "北京怀柔科学城发展集团有限公司、北京嵌入式系统技术行业协会、北京交叉科学学会",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "北京",
+    "cities": [
+      "北京"
+    ],
+    "format": "线下",
+    "tags": [
+      "硬件",
+      "AI for Science",
+      "具身智能",
+      "AI Agent",
+      "AIGC",
+      "OPC"
+    ],
+    "summary": "在怀柔科学城现场公布命题、48 小时封闭开发并当场评奖，设具身机器人控制、AI for Science 智能体、OPC 商业模式、AIGC 等五个方向；个人或不超过 5 人组队。",
+    "url": "https://opc.book2048.com",
+    "start": "2026-11-15",
+    "end": "2026-11-16",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/48-2026-ai-for-science-opc-2026-11-h70n",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-11-10"
+  },
+  {
+    "id": "city-2026-2026-11-55vt",
+    "title": "第四届开放原子大赛 — 2026 开源行业解决方案创新赛（决赛）",
+    "organization": "开放原子开源基金会",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "北京",
+    "cities": [
+      "北京"
+    ],
+    "format": "线下",
+    "tags": [
+      "硬件",
+      "开源",
+      "开源基础软件",
+      "智能硬件",
+      "AIGC视频",
+      "创新赛"
+    ],
+    "summary": "设开源基础软件、开源智能硬件、AIGC 视频创作三条赛道的创新赛，11 月 13 日在北京亦庄通明湖会议中心决赛；赛制更接近长周期创新大赛而非限时黑客松，日期仅为决赛日。",
+    "url": "https://events.waytoagi.com/events/e_fa883cfcd9",
+    "start": "2026-11-13",
+    "end": "2026-11-13",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-2026-11-55vt",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-31"
+  },
+  {
+    "id": "city-2026-ai-2026-10-kzo2",
+    "title": "2026 国际 AI 黑客松（世界脑洞营业中）",
+    "organization": "新京报、贝壳财经、BAIA、北京市人工智能协会",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "北京",
+    "cities": [
+      "北京"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "青年",
+      "国际"
+    ],
+    "summary": "面向全球不限专业、国籍的年轻人，在北京用三天把现实难题做成 AI 原型，约 200 人参赛、设五条 AI 赛道。",
+    "url": "https://finance.sina.com.cn/wm/2026-10-19/doc-inivueuh0913393.shtml",
+    "start": "2026-10-30",
+    "end": "2026-11-01",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/2026-ai-2026-10-kzo2",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-25"
+  },
+  {
+    "id": "city-ai-2026-10-0lk2",
+    "title": "北纬社区 AI 黑客松大赛",
+    "organization": "北纬港湾 / 中关村 AI 北纬社区",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "北京",
+    "cities": [
+      "北京"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "黑客松"
+    ],
+    "summary": "由北纬港湾与中关村 AI 北纬社区联合主办的 AI 主题黑客松，在北京中关村 AI 北纬社区举行为期三天的线下开发活动。",
+    "url": "https://lianpu.com/event/bei-wei-she-qu-ai-hei-ke-song-da-sai",
+    "start": "2026-10-23",
+    "end": "2026-10-25",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-2026-10-0lk2",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ai-2026-12-6fmo",
+    "title": "第五元素 · AI × 数据创新赛",
+    "organization": "主办方待确认",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "杭州",
+    "cities": [
+      "杭州"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "数据",
+      "线下共创",
+      "新手友好"
+    ],
+    "summary": "杭州为期五天的线下 AI 与数据共创赛，从真实问题出发组队做出可体验的产品原型，最后路演评审并颁奖。",
+    "url": "https://luma.com/9d8jr1ne",
+    "start": "2026-12-04",
+    "end": "2026-12-08",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-2026-12-6fmo",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-04"
+  },
+  {
+    "id": "city-fdt-x-lab-2026-12-38md",
+    "title": "FDT·X Lab 黑客松 流动世代",
+    "organization": "FDT·X Lab",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "杭州",
+    "cities": [
+      "杭州"
+    ],
+    "format": "线下",
+    "tags": [
+      "黑客松",
+      "线下",
+      "团队协作"
+    ],
+    "summary": "由 FDT·X Lab 主办、在杭州举行的三天线下黑客松，首日用于对齐业务目标、确认资源与约束并完成组队分工，随后团队协作开发并展示作品。",
+    "url": "https://lianpu.com/event/fdt-x-lab-hackathon-2-0-liudong-shidai",
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/fdt-x-lab-2026-12-38md",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-ai-payathon-2026-2026-12-5tqe",
+    "title": "支付宝AI付 PAYATHON 2026",
+    "organization": "支付宝",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "杭州",
+    "cities": [
+      "杭州"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "支付",
+      "金融科技"
+    ],
+    "summary": "支付宝/蚂蚁集团主办的AI支付主题黑客松，设五条赛道，参赛者需为AI产品接入支付并验证商业价值，线上报名提交、12月26日线下决赛路演。",
+    "url": "https://mp.weixin.qq.com/s/DJKeKYxU-frEyaM6qVCg9g",
+    "start": "2026-12-01",
+    "end": "2026-12-26",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-payathon-2026-2026-12-5tqe",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-01"
+  },
+  {
+    "id": "city-ai-2026-11-fwxv",
+    "title": "一万个回答 · AI 文化造物黑客松",
+    "organization": "杭州 AI 工坊、SHOUKEN 首肯文化、涂鸦智能 Tuya",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "杭州",
+    "cities": [
+      "杭州"
+    ],
+    "format": "线下",
+    "tags": [
+      "硬件",
+      "AI",
+      "文创",
+      "智能硬件",
+      "造物"
+    ],
+    "summary": "聚焦 AI 与文化创意产品结合的四天线下黑客松，在杭州把文化题材做成 AI 造物作品；魔搭社区活动页收录并标注 6.6 万元现金奖励。",
+    "url": "https://ai-gongfang.feishu.cn/wiki/XBWpwiOC0i9SXbk1QRbcNePenTg",
+    "start": "2026-11-05",
+    "end": "2026-11-08",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-2026-11-fwxv",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-10-31"
+  },
+  {
+    "id": "city-shein-ai-2026-11-3scq",
+    "title": "SHEIN AI 创新挑战赛",
+    "organization": "SHEIN",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "南京",
+    "cities": [
+      "南京"
+    ],
+    "format": "线上+线下",
+    "tags": [
+      "AI",
+      "大学生",
+      "企业赛题",
+      "供应链"
+    ],
+    "summary": "SHEIN 面向在校大学生开放，围绕全球运营与履约的 8 道真实业务赛题，线上提交作品，入围后赴南京参加现场决赛。",
+    "url": "https://careers.shein.cn/ai-challenge",
+    "start": "2026-11-12",
+    "end": "2026-12-24",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/shein-ai-2026-11-3scq",
+    "provenance": "用户资料 · 城市黑客松",
+    "deadline": "2026-12-09"
+  },
+  {
+    "id": "city-ai-2026-10-xvo7",
+    "title": "「枫客松」AI 黑客松",
+    "organization": "FluxHouse 南客松",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "南京",
+    "cities": [
+      "南京"
+    ],
+    "format": "线下",
+    "tags": [
+      "AIGC",
+      "文旅",
+      "内容创作"
+    ],
+    "summary": "在南京栖霞山举办的两天线下黑客松，主题是用 AIGC 做文旅内容创作，并为外地选手提供参赛补贴。",
+    "url": "https://hackertrip.space/hackathon/ht-ai-67962884",
+    "start": "2026-10-31",
+    "end": "2026-11-01",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/ai-2026-10-xvo7",
+    "provenance": "用户资料 · 城市黑客松"
+  },
+  {
+    "id": "city-aix-origin-2026-08-is60",
+    "title": "AIX ORIGIN | 首届深港联动黑客松",
+    "organization": "InnoAlx",
+    "category": "黑客松",
+    "region": "中国大陆",
+    "city": "深圳",
+    "cities": [
+      "深圳"
+    ],
+    "format": "线下",
+    "tags": [
+      "AI",
+      "黑客松",
+      "深港联动"
+    ],
+    "summary": "由 InnoAlx 主办的首届深港联动黑客松，在深圳线下集中开发，涵盖 Workshop、冲刺开发、Demo 路演与颁奖环节。",
+    "url": "https://lianpu.com/event/aix-origin-shou-jie-shen-gang-lian-dong-hei-ke-song",
+    "start": "2026-08-31",
+    "end": "2026-09-06",
+    "type": "listing",
+    "sourceName": "The Night Watch 黑客松目录",
+    "sourceUrl": "https://hackathon.thenight-watch.com/h/aix-origin-2026-08-is60",
+    "provenance": "用户资料 · 城市黑客松"
+  }
+]
